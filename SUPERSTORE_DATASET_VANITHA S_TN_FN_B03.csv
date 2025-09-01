@@ -1,0 +1,1021 @@
+OrderID,FirstName,LastName,Region,Category,SubCategory,Quantity,UnitPrice,Discount,TotalSales,OrderDate,City,State,Age
+ORD-1000,Eva,Smith,west,Furniture,Electrnoics,3.0,303.56,0.1,,2020-12-03,Austin,TX,28.0
+ORD-1001,Bob,Miller,West,Furniture,Tables,4.0,342.85,0.3,959.98,2020-05-02,Houston,TX,43.0
+ORD-1002,Fiona,Davis,Central,Technology,Binders,8.0,289.8,0.3,1622.88,2021-03-22,AUSTIN,TX,45.0
+ORD-1003,Chris,Brown,West,Technology,Accessories,3.0,217.39,0.0,652.17,2021-09-02,Austin,TX,44.0
+ORD-1004,Eva,Williams,,Furniture,Electrnoics,6.0,141.58,0.3,594.64,2023-08-07,New York,NY,36.0
+ORD-1005,Hannah,Brown,central,Furniture,Phones,1.0,385.45,0.1,346.9,2021-11-01,Phoenix,AZ,62.0
+ORD-1006,Alice,Brown,South,Technology,Accessories,7.0,117.0,0.0,819.0,2023-12-06,Austin,TX,44.0
+ORD-1007,Eva,Brown,East,Technology,Electrnoics,8.0,347.72,0.0,2781.76,2021-09-06,Houston,TX,37.0
+ORD-1008,Fiona,Davis,South,Furniture,Accessories,8.0,120.5,0.1,867.6,2022-06-15,Phoenix,AZ,20.0
+ORD-1009,Chris,Brown,Central,Furniture,Binders,3.0,314.54,,754.9,2020-10-07,Houston,TX,33.0
+ORD-1010,Bob,Jones,East,Furniture,Electrnoics,1.0,374.8,0.3,262.36,2022-12-02,Los Angeles,CA,56.0
+ORD-1011,Fiona,Davis,Central,Office Supplies,Storage,9.0,113.26,0.0,1019.34,2021-08-18,jacksonville,FL,61.0
+ORD-1012,Fiona,Jones,Central,Technology,Chairs,6.0,34.67,0.2,166.42,2021-12-03,Los Angeles,CA,46.0
+ORD-1013,Alice,Davis,West,Office Supplies,Phones,9.0,69.83,0.1,565.62,2022-12-10,los angeles,XX,32.0
+ORD-1014,David,Miller,East,Technology,Chairs,7.0,304.97,0.3,1494.35,2020-07-28,new york,NY,47.0
+ORD-1015,Chris,Johnson,West,Technology,Accessories,1.0,425.48,0.3,297.84,2020-05-05,Chicago,IL,57.0
+ORD-1016,Jane,Smith,EAST,Technology,Tables,1.0,27.27,0.0,27.27,2021-05-06,Jacksonville,FL,18.0
+ORD-1017,Fiona,Brown,Central,Technology,Phones,6.0,368.4,0.3,1547.28,2022-08-17,New York,NY,46.0
+ORD-1018,David,Miller,CENTRAL,Technology,Accessories,5.0,173.95,0.3,608.82,2022-08-27,Houston,TX,47.0
+ORD-1019,Jane,Johnson,South,Technology,Chairs,9.0,241.87,0.3,1523.78,2021-08-03,New York,NY,57.0
+ORD-1020,Chris,Smith,East,Technology,Binders,2.0,464.79,0.3,650.71,2022-02-15,Houston,TX,63.0
+ORD-1021,John,Garcia,West,Office Supplies,Binders,8.0,169.33,0.1,1219.18,2020-09-14,Chicago,IL,49.0
+ORD-1022,Hannah,Williams,South,Furniture,Tables,5.0,,0.2,941.36,2023-04-26,Austin,TX,27.0
+ORD-1023,David,Jones,South,Furniture,Phones,,11.77,0.1,21.19,2020-08-17,New York,NY,44.0
+ORD-1024,George,Garcia,South,Office Supplies,Phones,6.0,45.39,0.1,245.11,2020-07-07,San Jose,CA,
+ORD-1025,John,Davis,West,Office Supplies,Phones,8.0,133.0,0.0,1064.0,2023-12-09,Austin,TX,53.0
+ORD-1026,Hannah,Smith,South,Office Supplies,Accessories,4.0,18.79,0.3,52.61,2020-01-10,San Diego,CA,59.0
+ORD-1027,Alice,Garcia,West,Office Supplies,Tables,2.0,317.53,0.1,571.55,2023-02-11,NEW YORK,NY,52.0
+ORD-1028,Eva,Williams,South,Technology,Phones,5.0,216.07,0.3,756.24,2023-01-04,Houston,TX,
+ORD-1029,Bob,Miller,West,Furniture,Accessories,2.0,276.33,0.1,497.39,2021-11-06,Jacksonville,FL,65.0
+ORD-1030,George,Smith,Central,Technology,Binders,2.0,91.45,0.1,164.61,2021-05-16,New York,NY,53.0
+ORD-1031,Alice,Garcia,Central,Furniture,Chairs,6.0,151.49,0.0,908.94,2020-03-25,HOUSTON,TX,42.0
+ORD-1032,Chris,Jones,Central,Furniture,Accessories,9.0,333.59,0.2,2401.85,2020-02-18,Chicago,XX,37.0
+ORD-1033,Alice,Jones,central,Office Supplies,Binders,,482.82,0.2,1545.02,2022-04-17,LOS ANGELES,CA,62.0
+ORD-1034,Eva,Johnson,Central,Technology,Binders,6.0,29.96,0.1,161.78,2022-10-04,New York,NY,
+ORD-1035,Chris,Garcia,South,Office Supplies,Chairs,,445.74,,3120.18,2021-11-19,Dallas,TX,40.0
+ORD-1036,George,Brown,South,Technology,Electrnoics,6.0,290.56,0.3,1220.35,2021-01-21,San Diego,CA,42.0
+ORD-1037,Eva,Garcia,South,Furniture,Tables,8.0,284.14,0.3,1591.18,2022-08-27,Dallas,TX,65.0
+ORD-1038,Jane,Miller,West,Office Supplies,Chairs,4.0,252.64,0.1,909.5,2023-11-13,Austin,TX,48.0
+ORD-1039,Bob,Smith,West,Office Supplies,Binders,1.0,39.35,0.2,31.48,2022-10-02,Austin,TX,23.0
+ORD-1040,George,Smith,West ,Furniture,Storage,7.0,49.49,0.0,346.43,2020-08-05,Los Angeles,CA,52.0
+ORD-1041,Jane,Miller,West,Furniture,Accessories,3.0,302.45,0.2,725.88,2022-10-01,Los Angeles,CA,21.0
+ORD-1042,Hannah,Garcia,Central,Furniture,Binders,6.0,,0.3,729.83,2023-10-01,Austin,TX,57.0
+ORD-1043,George,Miller,Central,Office Supplies,Tables,2.0,459.05,0.2,734.48,2023-06-07,New York,NY,37.0
+ORD-1044,Hannah,Williams,Central,Technology,Phones,9.0,206.26,0.3,1299.44,2020-09-11,Phoenix,AZ,58.0
+ORD-1045,Chris,Davis,East,Office Supplies,Binders,1.0,75.92,0.0,75.92,2020-08-23,New York,NY,18.0
+ORD-1046,Jane,Miller,South,Technology,Phones,6.0,358.79,0.0,2152.74,2022-11-15,San Diego,CA,62.0
+ORD-1047,Bob,Jones,West,Office Supplies,Storage,6.0,150.21,0.1,811.13,2023-07-08,Austin,TX,43.0
+ORD-1048,Eva,Miller,west,Office Supplies,Binders,5.0,265.11,0.1,1193.0,2020-09-27,Dallas,TX,51.0
+ORD-1049,Fiona,Smith,Central,Furniture,Chairs,5.0,350.43,0.2,1401.72,2020-05-02,Los Angeles,CA,27.0
+ORD-1050,Alice,Jones,West,Technology,Phones,1.0,450.63,0.0,450.63,2021-10-17,Dallas,TX,40.0
+ORD-1051,John,Smith,West,Office Supplies,Storage,5.0,397.13,0.0,1985.65,2023-07-04,Austin,TX,41.0
+ORD-1052,Bob,Johnson,South,Furnture,Chairs,2.0,339.8,0.1,611.64,2023-12-15,Chicago,IL,30.0
+ORD-1053,Jane,Brown,central,Furnture,Chairs,7.0,341.42,0.3,1672.96,2020-09-15,AUSTIN,TX,46.0
+ORD-1054,Fiona,Smith,SOUTH,Furniture,Chairs,3.0,473.23,0.2,1135.75,2022-08-05,San Jose,CA,63.0
+ORD-1055,Bob,Jones,East,Technology,Chairs,4.0,151.43,0.2,,2020-02-16,San Diego,CA,44.0
+ORD-1056,Jane,Johnson,East,Office Supplies,Binders,3.0,5.55,0.1,14.98,2022-05-12,San Jose,CA,48.0
+ORD-1057,David,Smith,East,Technology,Electrnoics,3.0,139.62,0.0,418.86,2021-06-08,Jacksonville,FL,60.0
+ORD-1058,David,Williams,Central,Office Supplies,Binders,4.0,112.86,0.1,406.3,2022-06-06,Dallas,TX,27.0
+ORD-1059,Hannah,Miller,West,Technology,Binders,5.0,332.61,0.1,1496.74,2020-07-26,Chicago,IL,48.0
+ORD-1060,Bob,Brown,Central,Furniture,Storage,1.0,318.69,0.1,286.82,2023-08-27,San Diego,CA,56.0
+ORD-1061,David,Smith,Central ,Office Supplies,Storage,4.0,298.76,0.1,1075.54,2022-01-16,Houston,TX,27.0
+ORD-1062,Jane,Johnson,West,Technology,Accessories,8.0,13.04,0.3,,2020-05-28,Jacksonville,FL,41.0
+ORD-1063,Hannah,Williams,South ,Furniture,Storage,7.0,365.75,0.3,1792.18,2021-03-13,Phoenix,AZ,50.0
+ORD-1064,Jane,Garcia,East,Furniture,Tables,9.0,,0.0,1486.35,2020-06-03,San Jose,CA,
+ORD-1065,Hannah,Johnson,South,Technology,Accessories,5.0,334.2,,1503.9,2023-01-18,San Diego,CA,52.0
+ORD-1066,Bob,Miller,East,Office Supplies,Storage,4.0,280.51,0.3,785.43,2020-12-23,San Diego,CA,62.0
+ORD-1067,Fiona,Johnson,Central,Office Supplies,Accessories,8.0,174.65,0.0,1397.2,2023-04-12,San Jose,CA,51.0
+ORD-1068,Eva,Williams,East,Furniture,Binders,9.0,71.62,0.1,580.12,2023-05-25,Jacksonville,FL,34.0
+ORD-1069,George,Johnson,Central,Office Supplies,Binders,7.0,51.74,0.2,289.74,2021-03-31,Chicago,IL,38.0
+ORD-1070,Fiona,Williams,South,Office Supplies,Accessories,7.0,416.6,0.3,2041.34,2022-02-14,Chicago,IL,49.0
+ORD-1071,Chris,Smith,Central,Office Supplies,Tables,5.0,459.61,0.0,2298.05,2021-09-20,Los Angeles,CA,20.0
+ORD-1072,Jane,Davis,SOUTH,Furniture,Tables,4.0,326.65,0.2,,2023-05-07,New York,NY,32.0
+ORD-1073,Chris,Williams,West,Technology,Accessories,1.0,56.2,0.1,50.58,2022-04-11,Jacksonville,FL,25.0
+ORD-1074,Fiona,Williams,West,Office Supplies,Storage,,204.0,0.1,1285.2,2021-04-30,Dallas,TX,49.0
+ORD-1075,Hannah,Brown,West,Furniture,Phones,1.0,365.82,0.1,329.24,2021-06-16,Dallas,TX,55.0
+ORD-1076,George,Williams,Central,Furniture,Tables,1.0,391.01,0.3,273.71,2020-07-18,Jacksonville,FL,43.0
+ORD-1077,George,Williams,West,Technology,Chairs,5.0,63.52,0.0,317.6,2021-01-05,San Jose,CA,47.0
+ORD-1078,John,Garcia,East,Office Supplies,Binders,9.0,5.02,0.2,36.14,2022-10-10,Dallas,TX,26.0
+ORD-1079,George,Davis,South,Office Supplies,Electrnoics,6.0,357.51,0.0,,2022-05-02,Dallas,TX,49.0
+ORD-1080,Eva,Smith,South,Technology,Chairs,3.0,181.52,0.3,381.19,2020-09-04,New York,NY,28.0
+ORD-1081,George,Miller,East,Technology,Accessories,3.0,130.97,0.0,392.91,2022-02-26,San Diego,CA,
+ORD-1082,Fiona,Brown,Central,Furniture,Binders,7.0,11.38,,55.76,2020-09-20,San Diego,CA,51.0
+ORD-1083,John,Garcia,Central,Furniture,Binders,6.0,272.45,0.1,1471.23,2022-12-17,Jacksonville,FL,58.0
+ORD-1084,Fiona,Jones,South,Technology,Tables,9.0,426.32,0.2,3069.5,2023-08-18,Austin,TX,35.0
+ORD-1085,Fiona,Davis,West,Office Supplies,Tables,6.0,479.03,0.1,2586.76,2020-01-31,San Diego,CA,36.0
+ORD-1086,Alice,Smith,Central,Furniture,Chairs,5.0,285.04,0.0,1425.2,2023-06-26,San Jose,CA,35.0
+ORD-1087,John,Smith,central,Furniture,Accessories,7.0,259.66,0.1,1635.86,2021-08-27,Houston,TX,54.0
+ORD-1088,Fiona,Jones,east,Office Supplies,Binders,1.0,47.1,0.2,37.68,2023-07-18,Austin,TX,35.0
+ORD-1089,Alice,Miller,East,Furniture,Chairs,7.0,276.69,0.1,1743.15,2023-11-18,New York,NY,
+ORD-1090,Alice,Williams,WEST,Furnture,Phones,3.0,193.09,0.2,463.42,2021-05-16,San Jose,CA,21.0
+ORD-1091,John,Garcia,Central,Office Supplies,Chairs,9.0,305.53,0.2,2199.82,2023-01-12,Chicago,IL,64.0
+ORD-1092,Chris,Johnson,CENTRAL,Office Supplies,Storage,6.0,197.42,0.1,1066.07,2023-10-20,New York,XX,60.0
+ORD-1093,Hannah,Brown,east,Technology,Chairs,9.0,,0.3,780.88,2022-06-04,Los Angeles,CA,44.0
+ORD-1094,Eva,Johnson,Central,Technology,Storage,5.0,52.01,0.0,260.05,2021-07-02,Dallas,TX,22.0
+ORD-1095,Hannah,Jones,SOUTH,Technology,Storage,7.0,160.88,0.3,788.31,2023-09-27,Phoenix,AZ,23.0
+ORD-1096,George,Smith,East,Office Supplies,Storage,4.0,52.84,0.3,147.95,2022-04-18,Chicago,IL,30.0
+ORD-1097,Eva,Miller,West,Office Supplies,Phones,,92.56,0.1,,2023-12-01,Austin,TX,40.0
+ORD-1098,George,Smith,East,Technology,Chairs,1.0,493.73,0.0,493.73,2023-12-19,San Jose,CA,59.0
+ORD-1099,Fiona,Brown,Central,Furniture,Chairs,7.0,224.83,0.0,1573.81,2023-01-21,Chicago,IL,42.0
+ORD-1100,Jane,Smith,West,Office Supplies,Phones,8.0,268.28,0.3,1502.37,2022-04-27,Los Angeles,CA,63.0
+ORD-1101,John,Smith,east,Furniture,Binders,5.0,437.44,0.1,1968.48,2021-09-05,San Jose,CA,21.0
+ORD-1102,Eva,Brown,South,Furniture,Tables,2.0,497.81,0.0,,2021-02-15,Phoenix,AZ,49.0
+ORD-1103,Eva,Garcia,South,Office Supplies,Chairs,5.0,293.44,0.3,1027.04,2021-03-07,Austin,TX,61.0
+ORD-1104,Fiona,Garcia,East,Office Supplies,Tables,6.0,407.17,0.0,2443.02,2021-11-08,New York,NY,
+ORD-1105,Chris,Brown,South,Furniture,Accessories,2.0,,0.1,300.31,2020-06-07,Jacksonville,FL,43.0
+ORD-1106,Alice,Miller,South,Furniture,Accessories,6.0,156.34,0.1,844.24,2020-01-14,Chicago,IL,59.0
+ORD-1107,Fiona,Jones,South,Technology,Phones,6.0,204.34,0.1,1103.44,2021-01-07,Phoenix,AZ,28.0
+ORD-1108,David,Davis,West,Technology,Accessories,1.0,337.89,0.0,337.89,2020-08-12,Los Angeles,CA,26.0
+ORD-1109,Alice,Smith,South,Office Supplies,Accessories,1.0,342.68,0.2,274.14,2023-01-01,Chicago,IL,28.0
+ORD-1110,John,Miller,South,Technology,Binders,3.0,161.04,0.0,483.12,2023-06-26,Houston,TX,19.0
+ORD-1111,Alice,Smith,South,Technology,Binders,3.0,70.94,0.2,170.26,2021-05-25,Houston,TX,62.0
+ORD-1112,Chris,Davis,West,Technology,Binders,4.0,318.04,0.1,1144.94,2021-08-25,Austin,TX,44.0
+ORD-1113,Alice,Jones,East,Technology,Accessories,2.0,68.52,0.3,95.93,2020-08-03,New York,NY,43.0
+ORD-1114,John,Garcia,Central ,Furniture,Phones,9.0,291.35,0.2,2097.72,2022-09-14,Austin,TX,25.0
+ORD-1115,Chris,Miller,South,Office Supplies,Storage,7.0,348.24,0.1,2193.91,2023-05-28,Austin,TX,38.0
+ORD-1116,Hannah,Williams,East,Technology,Storage,7.0,351.8,0.1,2216.34,2022-04-19,Dallas,TX,38.0
+ORD-1117,Eva,Williams,SOUTH,Furnture,Tables,6.0,377.97,0.2,1814.26,2021-12-27,New York,NY,25.0
+ORD-1118,Eva,Davis,west ,Furniture,Storage,3.0,437.07,0.3,917.85,2023-05-29,Dallas,TX,18.0
+ORD-1119,George,Williams,,Furniture,Storage,6.0,252.48,0.1,1363.39,2023-11-13,san jose,CA,55.0
+ORD-1120,Hannah,Garcia,West,Technology,Binders,8.0,366.47,0.2,2345.41,2021-07-07,Phoenix,AZ,30.0
+ORD-1121,Hannah,Davis,South,Technology,Binders,8.0,311.49,0.3,1744.34,2022-12-01,Phoenix,AZ,26.0
+ORD-1122,Alice,Garcia,South,Office Supplies,Accessories,9.0,97.39,0.3,613.56,2021-11-06,New York,NY,45.0
+ORD-1123,Eva,Jones,,Technology,Tables,1.0,17.72,,15.95,2022-05-22,New York,NY,23.0
+ORD-1124,John,Smith,Central,Technology,Chairs,1.0,145.85,0.0,145.85,2020-10-09,San Jose,CA,
+ORD-1125,Bob,Jones,west,Furniture,Tables,3.0,224.3,0.0,672.9,2022-12-17,Phoenix,AZ,40.0
+ORD-1126,Bob,Jones,SOUTH,Office Supplies,Tables,3.0,310.47,0.1,838.27,2022-04-13,San Jose,CA,65.0
+ORD-1127,Chris,Garcia,West,Technology,Phones,8.0,425.73,0.3,2384.09,2021-06-20,Jacksonville,FL,53.0
+ORD-1128,Eva,Davis,Central,Technology,Accessories,1.0,102.14,0.1,91.93,2023-01-01,Los Angeles,CA,34.0
+ORD-1129,Eva,Davis,West,Furniture,Phones,2.0,67.15,0.2,107.44,2022-07-11,Houston,TX,26.0
+ORD-1130,Bob,Williams,Central,Furniture,Tables,2.0,481.92,0.0,963.84,2023-02-26,Jacksonville,FL,29.0
+ORD-1131,Eva,Johnson,Central,Furnture,Electrnoics,3.0,58.48,0.2,140.35,2022-04-21,Austin,TX,39.0
+ORD-1132,Alice,Smith,West,Office Supplies,Tables,6.0,241.85,0.1,1305.99,2023-12-20,Chicago,IL,29.0
+ORD-1133,David,Garcia,West,Office Supplies,Storage,1.0,294.85,0.1,265.36,2022-08-05,Dallas,TX,23.0
+ORD-1134,Jane,Williams,East,Furniture,Phones,2.0,272.98,0.3,382.17,2021-10-26,San Diego,CA,61.0
+ORD-1135,Hannah,Miller,South,Furniture,Tables,,47.59,0.3,33.31,2023-02-22,Chicago,IL,26.0
+ORD-1136,George,Johnson,CENTRAL,Technology,Binders,5.0,33.23,0.3,116.3,2020-03-07,New York,NY,54.0
+ORD-1137,Chris,Johnson,East,Furniture,Accessories,7.0,57.21,0.2,320.38,2020-01-06,Los Angeles,CA,20.0
+ORD-1138,David,Garcia,West,Technology,Accessories,8.0,294.87,0.3,1651.27,2021-09-28,Jacksonville,FL,51.0
+ORD-1139,Bob,Brown,South,Office Supplies,Binders,1.0,274.45,0.1,,2020-11-09,San Diego,CA,25.0
+ORD-1140,Hannah,Smith,East,Office Supplies,Accessories,7.0,120.7,0.3,591.43,2023-09-11,San Diego,CA,27.0
+ORD-1141,Eva,Johnson,Central,Technology,Storage,5.0,320.7,0.0,1603.5,2021-07-18,New York,NY,64.0
+ORD-1142,George,Garcia,EAST,Furniture,Storage,1.0,410.93,0.3,287.65,2022-04-05,Jacksonville,FL,58.0
+ORD-1143,Eva,Garcia,Central,Office Supplies,Electrnoics,3.0,25.58,0.2,61.39,2021-05-20,SAN DIEGO,CA,59.0
+ORD-1144,John,Williams,West,Furniture,Chairs,7.0,251.57,0.0,1760.99,2023-01-10,Jacksonville,FL,60.0
+ORD-1145,John,Miller,South ,Office Supplies,Chairs,1.0,346.21,0.0,346.21,2022-10-22,Dallas,TX,26.0
+ORD-1146,George,Brown,South,Technology,Accessories,7.0,129.89,0.0,909.23,2020-07-22,Dallas,TX,31.0
+ORD-1147,George,Smith,South,Technology,Electrnoics,5.0,157.35,,629.4,2021-10-23,San Diego,CA,54.0
+ORD-1148,Bob,Davis,West,Technology,Storage,1.0,308.75,0.1,277.88,2022-03-15,San Diego,CA,44.0
+ORD-1149,George,Jones,CENTRAL,Office Supplies,Storage,1.0,449.48,0.3,314.64,2021-02-07,New York,NY,58.0
+ORD-1150,Alice,Miller,West,Furniture,Binders,1.0,405.91,0.0,405.91,2023-01-31,Jacksonville,FL,49.0
+ORD-1151,Eva,Miller,South,Furniture,Storage,9.0,293.65,0.0,2642.85,2021-06-19,Phoenix,AZ,21.0
+ORD-1152,David,Williams,West,Furniture,Binders,3.0,366.46,0.0,1099.38,2023-10-23,san jose,CA,19.0
+ORD-1153,Fiona,Davis,WEST,Office Supplies,Chairs,5.0,185.59,0.1,835.16,2023-05-20,San Jose,CA,50.0
+ORD-1154,George,Johnson,West,Office Supplies,Chairs,9.0,322.28,0.1,2610.47,2021-07-30,Chicago,IL,38.0
+ORD-1155,Chris,Johnson,CENTRAL,Office Supplies,Accessories,6.0,235.76,0.2,1131.65,2023-05-17,Chicago,IL,18.0
+ORD-1156,John,Williams,East,Office Supplies,Chairs,9.0,99.02,0.1,802.06,2022-02-01,San Diego,CA,61.0
+ORD-1157,Alice,Garcia,East,Office Supplies,Accessories,8.0,352.36,0.3,,2020-04-26,Houston,TX,28.0
+ORD-1158,Hannah,Johnson,West,Furniture,Tables,8.0,,0.2,1794.88,2021-09-19,dallas,TX,18.0
+ORD-1159,Fiona,Brown,East,Office Supplies,Tables,1.0,182.52,0.2,146.02,2022-01-18,Austin,TX,63.0
+ORD-1160,David,Smith,East,Office Supplies,Phones,9.0,456.11,0.3,2873.49,2020-04-14,Jacksonville,FL,
+ORD-1161,Fiona,Miller,West,Furnture,Accessories,6.0,15.36,0.3,64.51,2021-05-09,Los Angeles,CA,
+ORD-1162,George,Miller,West,Furnture,Phones,9.0,161.31,0.3,1016.25,2020-02-15,Los Angeles,CA,19.0
+ORD-1163,Bob,Brown,South,Furniture,Phones,3.0,33.16,0.2,79.58,2022-04-02,Dallas,TX,32.0
+ORD-1164,John,Davis,east,Furniture,Tables,3.0,384.43,0.2,922.63,2023-09-16,Chicago,IL,25.0
+ORD-1165,John,Johnson,Central,Technology,Accessories,6.0,352.54,0.2,1692.19,2023-05-24,new york,NY,64.0
+ORD-1166,Hannah,Miller,West,Technology,Tables,9.0,169.02,0.3,1064.83,2022-09-08,Los Angeles,CA,43.0
+ORD-1167,Bob,Jones,South,Technology,Phones,7.0,339.45,0.3,1663.3,2022-08-17,San Diego,CA,57.0
+ORD-1168,Eva,Davis,Central,Technology,Accessories,3.0,200.99,0.0,602.97,2022-04-24,houston,TX,59.0
+ORD-1169,Jane,Smith,EAST,Furnture,Phones,3.0,379.35,0.1,1024.25,2021-03-24,Los Angeles,CA,52.0
+ORD-1170,Alice,Smith,South,Technology,Storage,2.0,229.82,,459.64,2021-06-19,San Jose,CA,63.0
+ORD-1171,John,Miller,West,Furniture,Accessories,9.0,209.08,0.3,1317.2,2021-05-25,houston,TX,58.0
+ORD-1172,Chris,Williams,central,Office Supplies,Accessories,3.0,467.69,0.2,1122.46,2021-06-23,Houston,TX,58.0
+ORD-1173,John,Davis,West,Technology,Phones,5.0,129.19,0.3,452.16,2020-01-16,Los Angeles,CA,38.0
+ORD-1174,Fiona,Miller,,Furniture,Storage,9.0,64.62,0.1,523.42,2020-08-30,New York,NY,55.0
+ORD-1175,John,Williams,Central,Furnture,Binders,8.0,294.35,0.0,2354.8,2023-05-15,New York,NY,25.0
+ORD-1176,John,Miller,East,Office Supplies,Tables,,,0.0,,2022-06-30,Chicago,XX,60.0
+ORD-1177,Jane,Jones,East,Technology,Phones,3.0,192.03,0.2,460.87,2023-07-18,Dallas,TX,49.0
+ORD-1178,Jane,Davis,,Office Supplies,Accessories,2.0,35.71,0.0,71.42,2022-01-30,San Diego,CA,
+ORD-1179,David,Garcia,West,Furniture,Tables,8.0,172.96,0.0,1383.68,2021-12-05,Austin,TX,61.0
+ORD-1180,Eva,Smith,central,Office Supplies,Tables,6.0,255.44,0.3,1072.85,2020-04-24,Phoenix,AZ,27.0
+ORD-1181,Chris,Miller,East,Furniture,Tables,6.0,85.15,,510.9,2023-08-15,Austin,TX,40.0
+ORD-1182,John,Jones,East,Office Supplies,Binders,9.0,330.76,0.0,2976.84,2021-01-31,SAN JOSE,CA,21.0
+ORD-1183,John,Williams,Central,Technology,Chairs,8.0,,0.0,3991.12,2021-01-28,New York,NY,65.0
+ORD-1184,Alice,Williams,East,Furniture,Phones,,228.61,0.2,731.55,2023-01-03,Chicago,IL,55.0
+ORD-1185,Jane,Smith,South,Office Supplies,Chairs,4.0,180.59,0.2,577.89,2022-09-04,San Jose,CA,47.0
+ORD-1186,Chris,Brown,South,Office Supplies,Chairs,9.0,203.35,0.3,1281.1,2023-01-31,Austin,TX,58.0
+ORD-1187,Hannah,Miller,South ,Office Supplies,Chairs,1.0,62.0,0.0,62.0,2020-10-23,Houston,XX,40.0
+ORD-1188,David,Davis,,Furniture,Tables,2.0,442.22,0.2,707.55,2022-09-28,Dallas,TX,22.0
+ORD-1189,Eva,Johnson,,Furniture,Storage,2.0,210.34,0.2,336.54,2020-06-26,Houston,TX,38.0
+ORD-1190,Bob,Williams,Central,Furniture,Tables,6.0,196.7,0.3,826.14,2023-05-23,Austin,TX,23.0
+ORD-1191,Eva,Davis,Central,Technology,Tables,4.0,331.55,0.1,1193.58,2022-08-24,Los Angeles,CA,34.0
+ORD-1192,Fiona,Davis,Central,Technology,Accessories,,223.81,0.0,671.43,2020-11-10,Dallas,TX,42.0
+ORD-1193,John,Garcia,Central,Furniture,Accessories,3.0,325.88,0.2,782.11,2022-11-28,Chicago,IL,41.0
+ORD-1194,David,Davis,WEST,Office Supplies,Chairs,3.0,35.42,0.3,74.38,2020-09-15,Jacksonville,FL,39.0
+ORD-1195,Fiona,Davis,Central,Technology,Tables,6.0,407.79,0.3,1712.72,2020-01-07,Houston,TX,30.0
+ORD-1196,Chris,Garcia,West,Furniture,Chairs,8.0,470.55,0.3,2635.08,2020-02-18,Los Angeles,CA,34.0
+ORD-1197,Bob,Williams,West,Office Supplies,Electrnoics,7.0,326.14,0.2,1826.38,2020-06-09,San Jose,CA,31.0
+ORD-1198,Jane,Davis,South,Technology,Storage,4.0,477.51,0.0,1910.04,2020-06-24,Jacksonville,FL,51.0
+ORD-1199,David,Brown,west,Office Supplies,Phones,4.0,79.96,0.1,287.86,2022-10-22,San Jose,CA,43.0
+ORD-1200,David,Brown,East,Office Supplies,Chairs,2.0,241.32,0.0,482.64,2022-09-27,New York,NY,36.0
+ORD-1201,John,Jones,West,Office Supplies,Storage,1.0,302.89,,212.02,2021-03-30,Jacksonville,FL,43.0
+ORD-1202,George,Garcia,South,Office Supplies,Phones,9.0,292.96,0.3,,2020-10-02,Dallas,TX,20.0
+ORD-1203,David,Jones,West,Technology,Binders,2.0,203.72,0.1,366.7,2021-05-12,New York,NY,19.0
+ORD-1204,Alice,Garcia,east,Technology,Chairs,8.0,172.35,0.0,1378.8,2021-11-06,Dallas,TX,45.0
+ORD-1205,Bob,Miller,East,Technology,Chairs,9.0,67.78,0.3,427.01,2022-11-17,San Diego,CA,19.0
+ORD-1206,Bob,Miller,East,Furniture,Binders,4.0,198.91,0.3,556.95,2023-09-18,Los Angeles,CA,39.0
+ORD-1207,Alice,Davis,South,Technology,Binders,8.0,85.52,0.0,684.16,2022-10-21,Austin,TX,24.0
+ORD-1208,Hannah,Johnson,South,Office Supplies,Chairs,9.0,368.51,,2321.61,2023-04-26,San Jose,CA,21.0
+ORD-1209,Alice,Miller,Central,Technology,Binders,5.0,108.37,0.0,541.85,2020-02-25,austin,TX,55.0
+ORD-1210,Alice,Johnson,South,Office Supplies,Tables,7.0,33.99,0.3,166.55,2021-06-30,jacksonville,FL,56.0
+ORD-1211,Bob,Miller,East,Furniture,Phones,4.0,278.42,0.0,1113.68,2023-02-09,Houston,TX,37.0
+ORD-1212,Eva,Smith,East,Office Supplies,Phones,1.0,299.64,0.1,269.68,2023-08-26,Houston,TX,23.0
+ORD-1213,Bob,Miller,South,Office Supplies,Phones,3.0,436.6,0.3,916.86,2020-02-05,San Jose,CA,26.0
+ORD-1214,George,Jones,west,Office Supplies,Tables,5.0,290.61,0.1,1307.75,2021-03-14,New York,NY,48.0
+ORD-1215,John,Williams,South,Furniture,Binders,3.0,176.01,0.3,369.62,2021-08-17,San Jose,CA,43.0
+ORD-1216,Fiona,Davis,South,Technology,Storage,7.0,402.49,0.3,1972.2,2023-09-10,San Diego,CA,53.0
+ORD-1217,Eva,Jones,EAST ,Technology,Binders,9.0,272.44,0.2,1961.57,2020-11-02,San Diego,CA,43.0
+ORD-1218,Jane,Williams,Central,Furniture,Chairs,6.0,44.24,0.0,265.44,2021-09-10,Austin,TX,45.0
+ORD-1219,Fiona,Brown,East,Office Supplies,Accessories,1.0,285.1,0.1,256.59,2023-02-06,Jacksonville,FL,22.0
+ORD-1220,John,Jones,Central,Technology,Phones,7.0,454.47,0.1,2863.16,2023-10-27,San Diego,CA,27.0
+ORD-1221,George,Brown,East,Furniture,Binders,3.0,201.17,0.1,,2020-12-22,Los Angeles,CA,35.0
+ORD-1222,George,Johnson,South,Technology,Storage,5.0,151.68,0.0,758.4,2020-06-29,New York,NY,32.0
+ORD-1223,Jane,Johnson,East,Furniture,Chairs,,76.02,0.2,243.26,2023-10-11,NEW YORK,NY,50.0
+ORD-1224,Eva,Smith,East,Office Supplies,Tables,5.0,79.97,0.1,,2020-03-08,San Diego,CA,22.0
+ORD-1225,Hannah,Miller,East,Furnture,Electrnoics,5.0,219.22,0.0,1096.1,2020-10-18,phoenix,AZ,54.0
+ORD-1226,Alice,Jones,South,Furniture,Storage,6.0,299.86,0.3,1259.41,2021-11-22,Houston,TX,57.0
+ORD-1227,Eva,Brown,South,Technology,Chairs,6.0,44.9,0.1,242.46,2020-06-29,Phoenix,AZ,39.0
+ORD-1228,Hannah,Williams,South,Technology,Phones,8.0,470.09,0.1,3384.65,2021-03-09,jacksonville,FL,39.0
+ORD-1229,George,Johnson,South,Furnture,Binders,8.0,378.79,0.2,2424.26,2022-07-02,Jacksonville,FL,
+ORD-1230,Bob,Miller,Central,Technology,Chairs,9.0,295.38,0.1,2392.58,2020-03-06,Dallas,TX,32.0
+ORD-1231,John,Johnson,Central,Furniture,Tables,8.0,415.08,0.1,2988.58,2022-11-10,Jacksonville,FL,34.0
+ORD-1232,Jane,Williams,West,Office Supplies,Storage,2.0,44.69,0.3,62.57,2021-01-18,Dallas,TX,62.0
+ORD-1233,John,Miller,South,Furniture,Storage,1.0,241.04,0.0,241.04,2020-02-08,New York,NY,45.0
+ORD-1234,Chris,Miller,CENTRAL,Furniture,Binders,2.0,316.9,0.0,633.8,2023-08-01,Los Angeles,CA,39.0
+ORD-1235,Chris,Brown,EAST,Furniture,Storage,2.0,415.18,0.2,664.29,2022-04-01,Chicago,IL,38.0
+ORD-1236,Eva,Brown,,Office Supplies,Storage,3.0,392.82,0.3,824.92,2021-08-24,Houston,TX,59.0
+ORD-1237,George,Jones,west,Technology,Chairs,7.0,142.15,0.0,995.05,2022-02-23,Dallas,TX,34.0
+ORD-1238,George,Jones,West,Furnture,Phones,2.0,470.74,,659.04,2023-09-21,AUSTIN,TX,22.0
+ORD-1239,Alice,Garcia,West,Technology,Binders,1.0,66.55,0.0,66.55,2023-04-26,Los Angeles,CA,35.0
+ORD-1240,Alice,Davis,East,Office Supplies,Chairs,6.0,438.19,0.3,1840.4,2021-11-01,San Jose,CA,34.0
+ORD-1241,Alice,Garcia,Central,Technology,Phones,9.0,485.62,0.2,3496.46,2023-06-20,Austin,TX,21.0
+ORD-1242,Bob,Smith,,Office Supplies,Chairs,3.0,92.69,0.1,,2023-01-01,Los Angeles,CA,24.0
+ORD-1243,Fiona,Johnson,South,Technology,Accessories,6.0,362.42,0.2,1739.62,2021-04-23,Austin,TX,42.0
+ORD-1244,David,Jones,West,Technology,Chairs,,24.94,0.0,74.82,2021-07-14,San Diego,CA,54.0
+ORD-1245,Fiona,Brown,East,Furniture,Storage,1.0,205.68,0.2,164.54,2020-04-10,Austin,TX,57.0
+ORD-1246,John,Williams,EAST,Office Supplies,Phones,5.0,260.56,0.1,1172.52,2021-05-28,DALLAS,TX,57.0
+ORD-1247,Fiona,Brown,,Furniture,Binders,4.0,,0.2,935.74,2020-06-24,Los Angeles,CA,60.0
+ORD-1248,Bob,Johnson,Central ,Furniture,Binders,7.0,468.29,0.0,3278.03,2020-08-25,San Jose,XX,
+ORD-1249,John,Garcia,WEST,Furniture,Phones,,337.76,0.0,2026.56,2022-06-28,Jacksonville,FL,36.0
+ORD-1250,Fiona,Brown,East,Furnture,Storage,7.0,243.23,0.2,1362.09,2022-12-18,Austin,TX,26.0
+ORD-1251,Bob,Davis,East,Office Supplies,Tables,5.0,405.79,0.1,1826.06,2023-01-27,San Jose,CA,40.0
+ORD-1252,David,Smith,Central,Technology,Chairs,4.0,475.51,0.2,1521.63,2022-05-20,los angeles,CA,
+ORD-1253,Fiona,Johnson,East,Furniture,Storage,7.0,15.92,0.1,100.3,2021-05-09,SAN JOSE,CA,49.0
+ORD-1254,Bob,Garcia,East,Technology,Accessories,7.0,491.35,0.3,2407.62,2022-08-04,Chicago,IL,48.0
+ORD-1255,Alice,Davis,East,Furniture,Phones,6.0,47.64,0.1,257.26,2022-01-24,Chicago,IL,34.0
+ORD-1256,George,Williams,Central,Office Supplies,Chairs,8.0,408.12,0.3,2285.47,2023-08-13,Austin,TX,65.0
+ORD-1257,Alice,Garcia,West,Office Supplies,Binders,4.0,143.77,,460.06,2020-07-29,AUSTIN,TX,56.0
+ORD-1258,George,Miller,SOUTH,Office Supplies,Tables,5.0,70.43,0.1,316.94,2023-02-20,Austin,TX,39.0
+ORD-1259,Jane,Davis,West,Furniture,Accessories,4.0,222.73,0.3,623.64,2023-06-06,Houston,TX,52.0
+ORD-1260,Jane,Davis,South,Office Supplies,Binders,1.0,323.76,0.3,226.63,2023-11-12,San Diego,CA,47.0
+ORD-1261,Jane,Smith,East,Furniture,Phones,8.0,193.57,0.3,1083.99,2020-05-19,San Jose,CA,57.0
+ORD-1262,David,Johnson,West,Technology,Chairs,,32.01,0.0,32.01,2021-06-24,Phoenix,AZ,54.0
+ORD-1263,Alice,Williams,South,Furniture,Electrnoics,5.0,301.73,0.2,1206.92,2023-11-15,New York,NY,43.0
+ORD-1264,George,Smith,Central,Technology,Chairs,6.0,451.69,0.3,1897.1,2020-09-26,Austin,TX,23.0
+ORD-1265,Bob,Garcia,Central,Furniture,Storage,6.0,194.69,0.1,1051.33,2022-11-01,dallas,TX,51.0
+ORD-1266,John,Smith,West,Technology,Tables,5.0,112.08,0.3,392.28,2023-11-13,Chicago,IL,49.0
+ORD-1267,Bob,Davis,WEST,Office Supplies,Storage,3.0,224.08,0.0,672.24,2023-09-22,chicago,IL,42.0
+ORD-1268,John,Johnson,,Technology,Storage,5.0,28.94,0.2,115.76,2021-05-20,Jacksonville,FL,30.0
+ORD-1269,Chris,Jones,WEST,Office Supplies,Phones,8.0,411.14,0.0,3289.12,2023-02-03,New York,NY,55.0
+ORD-1270,Bob,Smith,East,Furnture,Tables,2.0,414.04,0.0,828.08,2020-02-01,SAN JOSE,CA,55.0
+ORD-1271,Fiona,Miller,East,Technology,Chairs,6.0,296.06,0.0,1776.36,2023-01-02,los angeles,CA,19.0
+ORD-1272,Fiona,Smith,Central,Furniture,Chairs,9.0,179.79,0.1,1456.3,2023-04-09,new york,NY,22.0
+ORD-1273,Eva,Garcia,Central ,Furniture,Accessories,8.0,400.89,0.2,2565.7,2022-12-28,san diego,CA,28.0
+ORD-1274,Alice,Garcia,South,Furniture,Binders,8.0,279.57,0.2,1789.25,2022-03-23,Austin,TX,28.0
+ORD-1275,John,Williams,Central,Furniture,Accessories,8.0,413.84,0.1,2979.65,2020-12-27,Dallas,TX,41.0
+ORD-1276,John,Garcia,central,Furniture,Accessories,7.0,317.57,0.2,1778.39,2023-12-27,San Jose,CA,31.0
+ORD-1277,Alice,Brown,West,Office Supplies,Chairs,8.0,393.28,0.0,3146.24,2022-07-17,SAN JOSE,CA,62.0
+ORD-1278,David,Johnson,Central,Furniture,Phones,6.0,301.29,0.2,1446.19,2020-04-09,Austin,TX,47.0
+ORD-1279,Eva,Johnson,South ,Office Supplies,Storage,2.0,210.0,0.1,378.0,2020-01-09,San Diego,CA,57.0
+ORD-1280,David,Jones,West,Office Supplies,Storage,2.0,479.18,0.0,958.36,2021-11-27,Austin,TX,64.0
+ORD-1281,David,Jones,south,Office Supplies,Storage,8.0,272.85,0.1,1964.52,2022-11-18,AUSTIN,TX,61.0
+ORD-1282,David,Johnson,Central,Technology,Tables,1.0,304.52,0.3,213.16,2023-02-11,New York,NY,52.0
+ORD-1283,Alice,Miller,South,Technology,Chairs,6.0,114.14,0.0,684.84,2021-04-06,Dallas,TX,38.0
+ORD-1284,David,Jones,west,Office Supplies,Phones,6.0,314.7,0.0,1888.2,2022-07-09,San Jose,CA,22.0
+ORD-1285,Fiona,Williams,East,Technology,Tables,4.0,287.95,0.2,921.44,2023-03-12,Jacksonville,FL,55.0
+ORD-1286,Jane,Garcia,South,Furniture,Binders,3.0,96.5,0.0,289.5,2021-01-24,Austin,TX,19.0
+ORD-1287,Chris,Johnson,South,Furniture,Phones,3.0,34.5,0.1,93.15,2021-09-23,Houston,TX,57.0
+ORD-1288,John,Davis,West,Office Supplies,Accessories,1.0,304.16,0.2,243.33,2021-11-12,Los Angeles,CA,
+ORD-1289,John,Jones,West,Furniture,Phones,3.0,383.03,0.3,804.36,2020-06-05,Austin,TX,51.0
+ORD-1290,Chris,Johnson,South,Office Supplies,Phones,4.0,,0.1,950.69,2020-11-30,Austin,TX,28.0
+ORD-1291,Alice,Brown,CENTRAL,Office Supplies,Storage,5.0,117.25,0.3,410.38,2020-09-16,san jose,CA,53.0
+ORD-1292,Bob,Smith,South,Furniture,Phones,3.0,334.93,0.3,703.35,2020-03-22,Chicago,IL,28.0
+ORD-1293,Alice,Garcia,West,Technology,Accessories,6.0,44.65,0.3,187.53,2022-01-23,Phoenix,AZ,26.0
+ORD-1294,John,Johnson,east,Furniture,Accessories,5.0,223.71,0.0,1118.55,2023-04-10,Los Angeles,CA,23.0
+ORD-1295,John,Smith,East,Furniture,Chairs,3.0,85.87,0.1,231.85,2023-06-08,Chicago,IL,51.0
+ORD-1296,Chris,Jones,Central,Office Supplies,Phones,6.0,96.31,0.1,520.07,2021-12-20,New York,NY,64.0
+ORD-1297,David,Smith,South,Office Supplies,Storage,6.0,105.14,0.0,630.84,2020-03-15,Houston,TX,54.0
+ORD-1298,Alice,Garcia,East,Office Supplies,Phones,8.0,196.42,0.2,1257.09,2023-07-17,Phoenix,AZ,49.0
+ORD-1299,George,Johnson,South,Office Supplies,Binders,2.0,30.32,0.3,42.45,2021-09-17,Los Angeles,CA,29.0
+ORD-1300,Chris,Brown,West,Technology,Electrnoics,1.0,,0.1,181.72,2020-03-02,Chicago,IL,62.0
+ORD-1301,Fiona,Miller,East,Technology,Storage,4.0,258.3,0.0,1033.2,2022-05-23,Dallas,TX,49.0
+ORD-1302,John,Jones,Central,Technology,Chairs,,244.23,0.3,1196.73,2020-11-15,Dallas,TX,34.0
+ORD-1303,Chris,Johnson,West,Office Supplies,Chairs,3.0,194.48,0.2,466.75,2020-04-11,San Diego,CA,21.0
+ORD-1304,Alice,Garcia,,Office Supplies,Accessories,3.0,420.38,0.2,1008.91,2023-12-23,Austin,TX,59.0
+ORD-1305,John,Jones,West,Office Supplies,Accessories,5.0,76.94,0.3,269.29,2022-05-23,Houston,TX,50.0
+ORD-1306,Bob,Williams,East,Technology,Tables,5.0,255.32,0.2,1021.28,2022-08-11,Phoenix,AZ,60.0
+ORD-1307,Chris,Smith,Central,Office Supplies,Storage,3.0,35.71,0.1,96.42,2020-09-11,Los Angeles,CA,65.0
+ORD-1308,Eva,Miller,Central,Furniture,Phones,9.0,40.22,0.1,325.78,2021-07-23,Dallas,TX,
+ORD-1309,John,Garcia,West,Furniture,Storage,4.0,289.06,0.1,1040.62,2020-04-21,Houston,TX,26.0
+ORD-1310,Alice,Williams,Central,Office Supplies,Tables,3.0,285.18,0.2,684.43,2022-09-11,Phoenix,AZ,51.0
+ORD-1311,Jane,Davis,West,Furniture,Accessories,2.0,439.63,0.1,791.33,2023-08-29,San Diego,CA,56.0
+ORD-1312,George,Johnson,West,Furniture,Storage,9.0,281.15,0.0,2530.35,2022-09-24,DALLAS,TX,47.0
+ORD-1313,Hannah,Brown,WEST,Technology,Storage,4.0,480.1,0.1,1728.36,2021-04-05,San Jose,CA,37.0
+ORD-1314,David,Jones,west,Office Supplies,Accessories,3.0,29.1,0.1,78.57,2021-12-08,Dallas,TX,56.0
+ORD-1315,Hannah,Smith,East,Office Supplies,Tables,7.0,53.51,0.2,299.66,2022-06-05,Jacksonville,FL,40.0
+ORD-1316,Alice,Jones,West,Technology,Accessories,8.0,26.81,0.1,193.03,2023-01-20,San Jose,CA,58.0
+ORD-1317,Fiona,Miller,South,Furniture,Chairs,2.0,96.71,0.3,135.39,2022-12-11,Houston,TX,61.0
+ORD-1318,Fiona,Johnson,CENTRAL,Furniture,Electrnoics,7.0,272.93,0.0,1910.51,2021-06-03,San Diego,XX,52.0
+ORD-1319,Jane,Jones,south,Office Supplies,Accessories,5.0,324.56,0.2,1298.24,2022-03-22,Chicago,IL,
+ORD-1320,David,Smith,East,Furniture,Tables,5.0,27.56,0.0,137.8,2023-01-26,New York,NY,65.0
+ORD-1321,Eva,Johnson,South,Technology,Binders,3.0,473.26,0.3,993.85,2020-08-23,austin,TX,56.0
+ORD-1322,Jane,Jones,Central,Technology,Chairs,5.0,421.87,0.2,1687.48,2023-10-29,Austin,XX,40.0
+ORD-1323,Hannah,Brown,South,Office Supplies,Electrnoics,2.0,151.82,0.2,242.91,2022-07-15,Dallas,TX,54.0
+ORD-1324,Jane,Garcia,East ,Technology,Accessories,4.0,43.21,0.1,155.56,2021-07-10,Los Angeles,XX,40.0
+ORD-1325,Hannah,Johnson,West,Technology,Chairs,,89.09,0.0,534.54,2021-10-10,San Jose,CA,56.0
+ORD-1326,John,Garcia,South,Office Supplies,Phones,1.0,67.84,0.3,47.49,2020-08-21,JACKSONVILLE,FL,45.0
+ORD-1327,Fiona,Davis,East,Technology,Accessories,4.0,66.03,0.3,184.88,2022-11-21,Dallas,TX,36.0
+ORD-1328,John,Johnson,East,Technology,Phones,6.0,261.69,0.2,1256.11,2023-08-05,San Diego,CA,65.0
+ORD-1329,George,Brown,Central,Technology,Storage,9.0,126.69,0.1,1026.19,2021-08-01,New York,NY,47.0
+ORD-1330,David,Garcia,Central,Furniture,Binders,2.0,182.28,0.2,291.65,2021-06-25,chicago,IL,38.0
+ORD-1331,Eva,Williams,south,Office Supplies,Chairs,7.0,494.81,0.2,2770.94,2020-04-23,New York,NY,41.0
+ORD-1332,Hannah,Smith,West,Office Supplies,Phones,6.0,343.74,0.2,1649.95,2020-07-22,Jacksonville,FL,38.0
+ORD-1333,Eva,Williams,East,Office Supplies,Tables,2.0,474.75,0.2,759.6,2022-11-18,New York,NY,43.0
+ORD-1334,Hannah,Jones,south,Furniture,Phones,8.0,75.57,0.3,423.19,2021-10-04,New York,NY,53.0
+ORD-1335,Alice,Brown,East,Furniture,Tables,7.0,194.16,0.3,951.38,2021-04-18,Houston,TX,43.0
+ORD-1336,Jane,Williams,east,Office Supplies,Accessories,5.0,279.59,0.2,1118.36,2021-11-27,San Diego,CA,50.0
+ORD-1337,George,Johnson,west,Furniture,Chairs,5.0,43.0,0.2,,2020-09-09,San Diego,CA,53.0
+ORD-1338,Fiona,Jones,WEST,Furnture,Electrnoics,7.0,7.07,0.1,44.54,2022-06-23,Phoenix,AZ,21.0
+ORD-1339,Hannah,Jones,South,Furniture,Phones,9.0,336.86,,2425.39,2021-01-20,Dallas,TX,26.0
+ORD-1340,Eva,Williams,West,Technology,Electrnoics,9.0,322.7,0.3,2033.01,2020-03-02,Los Angeles,CA,25.0
+ORD-1341,George,Davis,West,Technology,Phones,9.0,208.34,0.0,1875.06,2021-05-29,PHOENIX,AZ,19.0
+ORD-1342,Bob,Williams,South,Office Supplies,Tables,6.0,247.37,0.3,1038.95,2021-03-05,San Diego,CA,46.0
+ORD-1343,Bob,Davis,West,Furniture,Phones,6.0,210.64,0.1,1137.46,2021-08-02,Austin,TX,40.0
+ORD-1344,John,Brown,Central,Furniture,Binders,3.0,16.88,0.3,35.45,2023-03-10,Dallas,TX,23.0
+ORD-1345,Fiona,Smith,East ,Technology,Accessories,1.0,171.01,0.0,171.01,2022-01-12,jacksonville,FL,
+ORD-1346,Alice,Williams,,Technology,Storage,7.0,92.66,0.2,518.9,2023-08-16,Houston,TX,53.0
+ORD-1347,Eva,Miller,East,Furniture,Tables,4.0,53.72,0.0,214.88,2021-11-05,chicago,IL,
+ORD-1348,Jane,Davis,East,Furniture,Binders,1.0,478.58,0.2,382.86,2020-11-06,Austin,TX,38.0
+ORD-1349,Jane,Williams,South,Furniture,Accessories,,301.68,0.2,1930.75,2021-04-15,San Diego,CA,39.0
+ORD-1350,Eva,Garcia,EAST,Furniture,Chairs,6.0,365.68,0.3,1535.86,2023-11-17,Dallas,TX,26.0
+ORD-1351,David,Johnson,,Furniture,Tables,6.0,161.11,0.3,676.66,2022-03-19,san diego,CA,51.0
+ORD-1352,Alice,Miller,East,Furniture,Storage,2.0,199.61,0.3,279.45,2020-06-20,san jose,CA,43.0
+ORD-1353,George,Miller,East,Furnture,Electrnoics,1.0,122.28,,110.05,2021-07-29,PHOENIX,AZ,18.0
+ORD-1354,Hannah,Davis,Central,Furniture,Storage,2.0,53.0,0.3,74.2,2020-01-31,Chicago,IL,53.0
+ORD-1355,David,Garcia,East,Technology,Chairs,4.0,93.62,0.1,337.03,2020-02-16,Chicago,IL,61.0
+ORD-1356,Hannah,Garcia,Central,Office Supplies,Chairs,2.0,399.77,0.3,559.68,2020-05-09,Los Angeles,CA,22.0
+ORD-1357,Hannah,Jones,South,Furniture,Tables,1.0,340.39,,272.31,2020-12-17,San Jose,CA,58.0
+ORD-1358,David,Davis,West,Technology,Phones,7.0,275.73,0.1,1737.1,2022-09-04,New York,NY,39.0
+ORD-1359,John,Smith,East,Office Supplies,Chairs,8.0,240.17,0.0,1921.36,2020-02-27,San Jose,CA,
+ORD-1360,Bob,Johnson,,Technology,Accessories,6.0,461.6,0.1,2492.64,2023-02-03,Chicago,IL,65.0
+ORD-1361,Hannah,Brown,WEST,Furniture,Phones,4.0,41.0,0.1,147.6,2022-03-22,Austin,TX,19.0
+ORD-1362,David,Miller,South,Furniture,Binders,6.0,143.9,0.0,863.4,2023-09-15,Los Angeles,CA,33.0
+ORD-1363,David,Brown,west,Furniture,Storage,3.0,178.22,0.1,481.19,2022-02-06,Jacksonville,FL,33.0
+ORD-1364,Chris,Williams,Central,Furniture,Phones,8.0,392.3,0.2,2510.72,2021-11-13,Austin,TX,39.0
+ORD-1365,John,Williams,West,Office Supplies,Storage,2.0,496.29,0.3,694.81,2023-11-07,Dallas,TX,60.0
+ORD-1366,Fiona,Brown,West,Office Supplies,Phones,5.0,124.13,,620.65,2023-03-31,New York,NY,18.0
+ORD-1367,Chris,Williams,WEST,Technology,Binders,1.0,437.78,0.3,306.45,2022-09-23,PHOENIX,AZ,32.0
+ORD-1368,Chris,Smith,EAST,Furniture,Chairs,6.0,416.16,0.2,1997.57,2020-10-12,Jacksonville,FL,41.0
+ORD-1369,Eva,Garcia,East,Technology,Binders,2.0,116.21,0.0,232.42,2022-12-30,Austin,TX,21.0
+ORD-1370,Bob,Williams,Central,Office Supplies,Chairs,4.0,202.67,0.3,567.48,2022-06-04,Dallas,TX,35.0
+ORD-1371,David,Jones,Central,Furniture,Chairs,6.0,207.79,0.3,872.72,2021-01-31,San Diego,CA,34.0
+ORD-1372,Bob,Williams,East,Furniture,Storage,8.0,489.22,0.2,3131.01,2020-01-26,Houston,TX,
+ORD-1373,Alice,Johnson,Central,Office Supplies,Accessories,8.0,94.54,0.3,529.42,2020-11-08,New York,NY,62.0
+ORD-1374,Eva,Smith,EAST,Office Supplies,Binders,6.0,400.58,0.2,1922.78,2020-05-05,Phoenix,AZ,27.0
+ORD-1375,Fiona,Johnson,South,Office Supplies,Phones,4.0,170.43,0.1,613.55,2023-12-02,Los Angeles,CA,18.0
+ORD-1376,Bob,Johnson,WEST,Office Supplies,Binders,8.0,366.78,0.2,2347.39,2023-05-06,San Jose,CA,19.0
+ORD-1377,Jane,Jones,West,Office Supplies,Storage,8.0,212.91,0.1,1532.95,2022-03-21,Houston,TX,39.0
+ORD-1378,Hannah,Smith,Central,Furniture,Chairs,1.0,291.29,0.0,291.29,2020-07-06,New York,NY,
+ORD-1379,Alice,Smith,East,Office Supplies,Storage,4.0,417.14,0.3,1167.99,2021-11-28,Jacksonville,FL,46.0
+ORD-1380,John,Davis,EAST,Furniture,Tables,4.0,403.06,0.2,1289.79,2022-03-20,San Diego,XX,
+ORD-1381,Fiona,Smith,Central,Furniture,Tables,7.0,433.88,0.2,2429.73,2021-12-16,Los Angeles,CA,34.0
+ORD-1382,Alice,Smith,East,Office Supplies,Phones,7.0,34.51,0.3,169.1,2021-03-25,Chicago,IL,29.0
+ORD-1383,Hannah,Smith,south,Office Supplies,Storage,8.0,347.57,0.3,1946.39,2021-06-06,Austin,TX,41.0
+ORD-1384,Eva,Jones,West,Furniture,Phones,5.0,74.29,0.0,371.45,2023-10-09,Austin,TX,
+ORD-1385,Hannah,Williams,Central,Office Supplies,Phones,7.0,210.83,0.0,1475.81,2022-09-12,Los Angeles,CA,61.0
+ORD-1386,Chris,Davis,Central,Office Supplies,Tables,8.0,276.55,0.2,1769.92,2021-10-19,Chicago,IL,47.0
+ORD-1387,Hannah,Johnson,east,Office Supplies,Phones,,,0.0,1839.24,2021-08-19,Austin,TX,37.0
+ORD-1388,Chris,Smith,Central,Technology,Tables,3.0,262.21,,707.97,2020-04-09,New York,NY,59.0
+ORD-1389,Eva,Miller,South,Furniture,Chairs,3.0,498.28,0.0,1494.84,2021-09-07,Los Angeles,CA,24.0
+ORD-1390,George,Williams,East,Technology,Storage,4.0,71.93,0.0,287.72,2022-08-05,Los Angeles,CA,59.0
+ORD-1391,Chris,Williams,East,Office Supplies,Phones,5.0,339.35,0.2,1357.4,2021-07-09,Jacksonville,FL,55.0
+ORD-1392,John,Johnson,East,Technology,Tables,1.0,201.02,0.1,180.92,2020-10-04,Chicago,IL,24.0
+ORD-1393,Hannah,Jones,east,Office Supplies,Binders,7.0,70.84,0.0,495.88,2021-05-05,Jacksonville,FL,47.0
+ORD-1394,Hannah,Brown,South,Technology,Phones,9.0,83.57,0.1,676.92,2020-09-11,Chicago,IL,29.0
+ORD-1395,John,Brown,east,Office Supplies,Accessories,8.0,474.89,0.1,3419.21,2021-01-15,Jacksonville,FL,48.0
+ORD-1396,Jane,Williams,Central,Technology,Chairs,5.0,440.4,0.1,1981.8,2022-06-10,Los Angeles,CA,35.0
+ORD-1397,David,Garcia,south,Technology,Chairs,4.0,453.99,0.3,1271.17,2021-06-25,San Jose,CA,63.0
+ORD-1398,George,Garcia,West,Technology,Binders,7.0,495.81,0.3,2429.47,2023-07-11,San Jose,CA,60.0
+ORD-1399,Fiona,Johnson,west,Furniture,Tables,5.0,108.12,,378.42,2022-04-04,San Jose,XX,19.0
+ORD-1400,Chris,Brown,Central,Furnture,Phones,7.0,180.94,0.3,886.61,2022-05-28,Los Angeles,XX,50.0
+ORD-1401,John,Williams,Central,Furniture,Tables,1.0,336.26,0.2,269.01,2023-09-14,Austin,TX,28.0
+ORD-1402,Eva,Jones,South,Office Supplies,Chairs,1.0,244.48,0.0,244.48,2023-02-12,San Diego,CA,51.0
+ORD-1403,Chris,Brown,West,Technology,Tables,3.0,212.1,0.3,445.41,2023-07-23,Phoenix,AZ,33.0
+ORD-1404,David,Williams,West,Office Supplies,Chairs,2.0,,0.2,291.39,2020-10-07,San Diego,CA,52.0
+ORD-1405,Eva,Williams,West ,Office Supplies,Tables,2.0,298.92,0.0,597.84,2023-07-22,San Jose,CA,50.0
+ORD-1406,Alice,Smith,West,Technology,Binders,7.0,289.92,0.3,1420.61,2022-02-11,Austin,TX,38.0
+ORD-1407,Hannah,Jones,,Furniture,Storage,2.0,,0.0,169.84,2022-04-22,Los Angeles,CA,37.0
+ORD-1408,Alice,Smith,East,Technology,Binders,4.0,238.51,0.3,667.83,2021-12-19,Dallas,TX,25.0
+ORD-1409,Chris,Johnson,Central,Furnture,Binders,2.0,278.97,0.2,446.35,2020-11-23,Austin,TX,43.0
+ORD-1410,David,Smith,East,Office Supplies,Storage,6.0,287.29,0.1,1551.37,2020-07-29,Dallas,TX,50.0
+ORD-1411,George,Miller,,Technology,Storage,8.0,109.0,0.1,784.8,2021-12-27,Los Angeles,CA,43.0
+ORD-1412,Chris,Smith,South,Furniture,Phones,4.0,372.42,0.0,1489.68,2022-07-11,New York,NY,54.0
+ORD-1413,John,Miller,South,Furniture,Electrnoics,5.0,17.47,0.2,69.88,2021-07-05,Chicago,IL,47.0
+ORD-1414,Bob,Brown,West,Office Supplies,Binders,4.0,180.64,0.1,650.3,2020-01-26,Phoenix,AZ,48.0
+ORD-1415,Chris,Garcia,West,Office Supplies,Binders,3.0,391.21,0.3,,2020-01-27,San Diego,CA,50.0
+ORD-1416,Hannah,Davis,South,Furniture,Chairs,5.0,284.13,0.1,1278.58,2021-12-02,jacksonville,FL,28.0
+ORD-1417,Hannah,Davis,East,Technology,Chairs,9.0,134.28,0.0,1208.52,2023-01-11,Jacksonville,FL,58.0
+ORD-1418,Chris,Williams,East,Office Supplies,Phones,8.0,349.0,0.0,2792.0,2021-11-12,Chicago,IL,22.0
+ORD-1419,Eva,Davis,West,Furniture,Electrnoics,8.0,285.86,0.2,1829.5,2021-02-16,Austin,TX,19.0
+ORD-1420,Bob,Miller,EAST,Office Supplies,Accessories,8.0,399.14,0.0,3193.12,2020-06-15,Jacksonville,FL,30.0
+ORD-1421,John,Jones,South,Technology,Phones,,368.84,0.1,2655.65,2020-06-17,Houston,TX,35.0
+ORD-1422,Chris,Smith,East,Furniture,Chairs,7.0,307.0,0.1,1934.1,2020-08-16,Jacksonville,FL,43.0
+ORD-1423,Eva,Miller,West,Office Supplies,Chairs,8.0,246.65,0.1,1775.88,2021-01-01,Los Angeles,CA,42.0
+ORD-1424,Hannah,Jones,south,Technology,Accessories,8.0,70.93,0.1,510.7,2021-06-11,Chicago,IL,61.0
+ORD-1425,Hannah,Garcia,East,Office Supplies,Tables,8.0,134.36,0.2,859.9,2022-03-01,Phoenix,AZ,31.0
+ORD-1426,David,Davis,Central,Technology,Tables,7.0,212.45,0.3,1041.0,2021-06-07,Chicago,IL,22.0
+ORD-1427,Chris,Garcia,South,Technology,Chairs,1.0,301.65,0.3,211.15,2022-12-31,Phoenix,AZ,59.0
+ORD-1428,Bob,Davis,South,Furniture,Tables,4.0,259.29,,829.73,2020-04-15,Houston,TX,19.0
+ORD-1429,Jane,Smith,CENTRAL,Technology,Storage,4.0,147.65,0.0,590.6,2022-01-01,Jacksonville,FL,21.0
+ORD-1430,Bob,Johnson,,Office Supplies,Phones,5.0,8.2,0.3,28.7,2022-08-22,Chicago,IL,29.0
+ORD-1431,Hannah,Smith,South,Technology,Electrnoics,6.0,250.64,0.0,1503.84,2023-07-29,Dallas,TX,28.0
+ORD-1432,Hannah,Brown,central,Technology,Chairs,4.0,146.38,0.3,409.86,2020-05-12,San Jose,CA,21.0
+ORD-1433,Alice,Miller,west,Furniture,Binders,2.0,368.63,0.0,737.26,2021-06-17,Houston,TX,60.0
+ORD-1434,Hannah,Williams,West,Technology,Accessories,6.0,16.85,0.2,80.88,2022-09-01,Austin,TX,26.0
+ORD-1435,John,Johnson,West,Technology,Chairs,8.0,294.49,0.1,2120.33,2020-09-25,Dallas,TX,27.0
+ORD-1436,Fiona,Smith,South,Office Supplies,Tables,8.0,471.03,0.0,3768.24,2023-12-06,Phoenix,AZ,44.0
+ORD-1437,Chris,Jones,CENTRAL,Furniture,Accessories,7.0,91.33,0.1,575.38,2021-11-03,Chicago,IL,23.0
+ORD-1438,Bob,Johnson,Central,Furniture,Binders,6.0,238.47,0.0,1430.82,2022-03-01,PHOENIX,AZ,
+ORD-1439,Fiona,Miller,EAST,Furniture,Tables,2.0,50.25,0.0,100.5,2020-01-18,Phoenix,AZ,59.0
+ORD-1440,Eva,Davis,East,Technology,Storage,7.0,314.71,0.0,2202.97,2020-04-26,Houston,TX,48.0
+ORD-1441,Jane,Johnson,Central,Furnture,Tables,5.0,277.51,0.0,1387.55,2022-03-08,Dallas,TX,39.0
+ORD-1442,John,Davis,Central,Technology,Storage,6.0,206.65,0.0,1239.9,2023-03-13,Chicago,IL,23.0
+ORD-1443,Bob,Miller,Central,Technology,Accessories,8.0,263.08,0.1,1894.18,2021-07-04,Jacksonville,FL,50.0
+ORD-1444,Fiona,Smith,,Office Supplies,Storage,8.0,448.8,0.0,3590.4,2022-07-17,New York,XX,46.0
+ORD-1445,Jane,Miller,CENTRAL,Office Supplies,Accessories,3.0,102.17,0.1,275.86,2022-01-22,SAN DIEGO,CA,38.0
+ORD-1446,Alice,Johnson,east,Office Supplies,Accessories,7.0,16.17,0.2,90.55,2021-02-25,san diego,CA,47.0
+ORD-1447,John,Jones,South,Office Supplies,Accessories,1.0,431.52,0.3,302.06,2023-10-24,Houston,TX,38.0
+ORD-1448,John,Garcia,CENTRAL,Office Supplies,Accessories,1.0,290.67,0.0,290.67,2021-10-07,Austin,TX,53.0
+ORD-1449,Alice,Johnson,East,Technology,Accessories,7.0,445.88,0.3,2184.81,2021-07-11,Los Angeles,CA,39.0
+ORD-1450,Chris,Miller,south,Furnture,Tables,9.0,300.49,0.1,2433.97,2020-02-19,New York,NY,63.0
+ORD-1451,Alice,Garcia,Central,Furniture,Accessories,,406.03,0.2,2273.77,2021-11-08,Chicago,IL,37.0
+ORD-1452,John,Miller,,Technology,Tables,5.0,217.69,0.2,870.76,2020-04-15,San Diego,CA,39.0
+ORD-1453,John,Jones,Central,Technology,Accessories,8.0,376.18,0.2,2407.55,2023-05-24,Austin,TX,57.0
+ORD-1454,Fiona,Miller,South,Office Supplies,Storage,2.0,456.96,0.3,639.74,2021-10-19,Los Angeles,CA,28.0
+ORD-1455,Hannah,Smith,East,Technology,Accessories,9.0,288.2,0.1,2334.42,2023-12-19,Dallas,TX,64.0
+ORD-1456,Jane,Williams,EAST,Office Supplies,Binders,6.0,94.49,0.0,566.94,2022-12-31,Chicago,IL,48.0
+ORD-1457,Alice,Davis,West,Furniture,Accessories,9.0,138.05,0.0,1242.45,2022-09-14,Phoenix,AZ,57.0
+ORD-1458,Jane,Davis,Central,Furniture,Accessories,2.0,,0.1,185.99,2022-04-21,Austin,TX,30.0
+ORD-1459,Alice,Johnson,,Technology,Electrnoics,3.0,127.19,0.3,267.1,2021-03-21,Chicago,IL,35.0
+ORD-1460,Eva,Williams,West,Furniture,Phones,8.0,156.68,0.0,1253.44,2023-04-24,New York,NY,39.0
+ORD-1461,John,Miller,East,Technology,Storage,1.0,279.79,0.1,251.81,2020-03-10,Phoenix,AZ,34.0
+ORD-1462,Hannah,Jones,South,Furniture,Binders,7.0,296.06,,2072.42,2020-05-29,New York,NY,55.0
+ORD-1463,Fiona,Johnson,South ,Office Supplies,Phones,7.0,216.12,0.2,1210.27,2023-06-23,San Jose,CA,42.0
+ORD-1464,Hannah,Miller,East,Office Supplies,Chairs,1.0,,0.0,309.63,2022-02-12,San Diego,CA,49.0
+ORD-1465,Hannah,Garcia,South,Office Supplies,Chairs,9.0,45.38,0.3,285.89,2023-01-27,Los Angeles,CA,32.0
+ORD-1466,Hannah,Brown,west,Office Supplies,Binders,8.0,48.46,0.1,348.91,2023-07-25,Austin,TX,30.0
+ORD-1467,Jane,Miller,Central,Technology,Storage,4.0,90.06,0.3,252.17,2022-08-01,Phoenix,AZ,43.0
+ORD-1468,Alice,Williams,,Furniture,Tables,5.0,261.45,0.1,1176.53,2021-03-30,San Diego,CA,28.0
+ORD-1469,George,Johnson,CENTRAL,Technology,Binders,2.0,110.93,0.2,177.49,2023-02-01,Houston,TX,30.0
+ORD-1470,Eva,Williams,South,Office Supplies,Phones,9.0,145.23,0.1,1176.36,2022-08-03,New York,NY,50.0
+ORD-1471,Bob,Johnson,Central,Furnture,Electrnoics,6.0,203.15,0.0,1218.9,2021-08-23,San Jose,CA,54.0
+ORD-1472,Hannah,Miller,South,Furniture,Accessories,3.0,406.87,0.0,1220.61,2021-10-14,New York,NY,55.0
+ORD-1473,Chris,Smith,South ,Technology,Chairs,7.0,11.86,0.2,66.42,2021-12-25,Chicago,IL,18.0
+ORD-1474,Jane,Garcia,WEST,Furniture,Phones,9.0,326.44,0.1,2644.16,2020-08-20,Dallas,TX,56.0
+ORD-1475,Fiona,Miller,south,Technology,Binders,3.0,336.09,0.2,806.62,2023-11-18,San Jose,CA,44.0
+ORD-1476,Bob,Davis,WEST,Furniture,Phones,2.0,400.33,0.0,800.66,2020-09-07,San Jose,CA,53.0
+ORD-1477,George,Williams,West ,Furniture,Binders,7.0,466.71,0.3,2286.88,2020-03-19,Los Angeles,CA,49.0
+ORD-1478,Chris,Brown,west,Office Supplies,Tables,7.0,14.97,0.2,83.83,2022-12-11,Austin,TX,58.0
+ORD-1479,George,Brown,east,Furniture,Accessories,4.0,81.12,0.3,,2022-06-16,Houston,TX,32.0
+ORD-1480,Bob,Jones,East,Office Supplies,Chairs,9.0,443.65,0.3,2795.0,2022-07-09,Houston,TX,48.0
+ORD-1481,Hannah,Johnson,South,Office Supplies,Phones,8.0,231.97,0.1,1670.18,2022-02-19,Los Angeles,CA,23.0
+ORD-1482,Chris,Williams,west,Office Supplies,Binders,1.0,284.47,0.2,227.58,2020-08-13,New York,NY,42.0
+ORD-1483,George,Jones,,Technology,Storage,1.0,333.2,0.3,233.24,2022-12-10,Jacksonville,FL,35.0
+ORD-1484,Fiona,Williams,West,Technology,Chairs,5.0,341.14,0.3,1193.99,2023-04-24,San Diego,CA,39.0
+ORD-1485,Alice,Davis,Central,Technology,Tables,6.0,466.21,0.1,2517.53,2022-11-23,Jacksonville,FL,48.0
+ORD-1486,John,Johnson,central,Technology,Binders,3.0,498.49,0.1,1345.92,2022-03-13,Chicago,IL,53.0
+ORD-1487,Alice,Miller,Central,Furniture,Accessories,9.0,361.48,0.0,3253.32,2022-01-11,Houston,TX,26.0
+ORD-1488,Bob,Miller,South,Furniture,Accessories,6.0,147.17,0.3,618.11,2020-05-10,Austin,TX,63.0
+ORD-1489,Jane,Brown,West,Technology,Tables,4.0,440.48,0.0,1761.92,2022-10-19,Dallas,TX,20.0
+ORD-1490,John,Miller,Central,Furniture,Tables,7.0,29.36,0.3,143.86,2021-09-23,New York,NY,50.0
+ORD-1491,Eva,Miller,East,Furniture,Accessories,8.0,119.39,0.0,955.12,2022-04-17,Austin,TX,44.0
+ORD-1492,Fiona,Davis,Central,Office Supplies,Phones,9.0,449.21,0.1,,2022-01-28,Austin,TX,60.0
+ORD-1493,Eva,Smith,,Office Supplies,Phones,6.0,131.81,0.2,632.69,2023-12-26,phoenix,AZ,18.0
+ORD-1494,Chris,Brown,,Office Supplies,Binders,6.0,,0.1,616.79,2021-12-04,San Jose,CA,61.0
+ORD-1495,John,Jones,SOUTH,Office Supplies,Storage,8.0,73.37,0.0,586.96,2021-05-11,San Diego,CA,26.0
+ORD-1496,Eva,Garcia,,Furniture,Binders,5.0,430.26,0.0,2151.3,2023-11-27,San Jose,CA,22.0
+ORD-1497,Eva,Smith,West,Technology,Storage,3.0,252.53,0.2,606.07,2020-11-18,Austin,TX,
+ORD-1498,George,Jones,East,Furniture,Tables,3.0,339.07,,712.05,2023-05-18,los angeles,CA,26.0
+ORD-1499,Alice,Johnson,WEST,Furnture,Chairs,6.0,123.34,0.0,740.04,2021-09-06,Jacksonville,FL,62.0
+ORD-1500,George,Smith,South ,Furniture,Binders,2.0,380.23,0.0,760.46,2020-11-24,Phoenix,AZ,45.0
+ORD-1501,John,Davis,SOUTH,Office Supplies,Binders,6.0,381.2,0.0,2287.2,2023-10-27,San Jose,CA,30.0
+ORD-1502,John,Jones,South,Office Supplies,Storage,6.0,159.74,0.2,,2020-05-12,Chicago,IL,41.0
+ORD-1503,Bob,Johnson,South,Office Supplies,Tables,8.0,208.29,0.1,1499.69,2022-04-14,DALLAS,TX,
+ORD-1504,George,Brown,west,Furnture,Tables,7.0,108.8,,761.6,2021-10-12,Dallas,TX,27.0
+ORD-1505,David,Garcia,CENTRAL,Furniture,Storage,8.0,488.4,0.2,3125.76,2020-04-30,San Diego,XX,59.0
+ORD-1506,Alice,Johnson,,Technology,Tables,,324.57,0.0,2921.13,2021-08-28,Chicago,IL,39.0
+ORD-1507,John,Miller,east,Office Supplies,Accessories,6.0,,0.3,1963.92,2022-08-22,San Jose,XX,
+ORD-1508,Bob,Williams,South,Technology,Phones,3.0,,0.2,372.43,2020-05-08,San Jose,CA,39.0
+ORD-1509,George,Johnson,South,Furniture,Accessories,3.0,392.04,0.0,1176.12,2023-01-19,Austin,TX,54.0
+ORD-1510,Alice,Johnson,East,Furniture,Chairs,1.0,384.1,0.2,307.28,2020-01-29,San Jose,CA,56.0
+ORD-1511,George,Garcia,West,Office Supplies,Binders,5.0,347.37,0.0,1736.85,2021-12-22,Chicago,IL,37.0
+ORD-1512,Eva,Williams,,Office Supplies,Chairs,4.0,482.99,0.1,1738.76,2020-11-28,Dallas,TX,27.0
+ORD-1513,Bob,Miller,CENTRAL,Technology,Binders,9.0,199.81,0.0,1798.29,2023-08-13,Austin,TX,27.0
+ORD-1514,Alice,Jones,East,Office Supplies,Phones,9.0,69.71,0.2,501.91,2023-02-27,New York,XX,43.0
+ORD-1515,Hannah,Jones,Central,Office Supplies,Tables,5.0,337.5,0.3,1181.25,2023-08-09,Chicago,IL,42.0
+ORD-1516,Chris,Johnson,West,Furniture,Accessories,4.0,366.01,0.3,1024.83,2023-04-11,Los Angeles,CA,45.0
+ORD-1517,Chris,Davis,WEST,Office Supplies,Storage,7.0,289.65,0.3,1419.28,2022-08-01,San Jose,CA,30.0
+ORD-1518,Alice,Davis,East,Office Supplies,Accessories,6.0,107.37,0.0,644.22,2022-11-13,Dallas,TX,32.0
+ORD-1519,George,Williams,West,Furniture,Phones,4.0,254.71,0.1,916.96,2023-01-27,Jacksonville,FL,23.0
+ORD-1520,Bob,Williams,,Furniture,Chairs,2.0,159.53,0.0,319.06,2023-11-30,San Jose,CA,29.0
+ORD-1521,Chris,Miller,EAST,Technology,Storage,1.0,216.6,0.3,151.62,2020-12-21,Los Angeles,CA,
+ORD-1522,Bob,Garcia,West,Office Supplies,Tables,4.0,324.38,0.2,1038.02,2020-05-18,Dallas,TX,49.0
+ORD-1523,Chris,Brown,East,Furniture,Phones,4.0,373.88,0.3,1046.86,2023-04-12,SAN DIEGO,CA,28.0
+ORD-1524,Eva,Jones,Central ,Technology,Storage,1.0,119.95,0.2,95.96,2020-01-29,San Jose,CA,55.0
+ORD-1525,George,Garcia,West,Technology,Phones,6.0,205.64,0.1,1110.46,2022-07-19,Austin,TX,50.0
+ORD-1526,Eva,Smith,south,Office Supplies,Phones,4.0,138.23,0.2,442.34,2021-05-10,Phoenix,AZ,19.0
+ORD-1527,Chris,Jones,West,Office Supplies,Tables,1.0,103.32,0.0,103.32,2022-10-10,Chicago,IL,32.0
+ORD-1528,Hannah,Garcia,East,Technology,Binders,1.0,392.78,0.0,392.78,2021-10-16,Los Angeles,CA,53.0
+ORD-1529,Hannah,Jones,East,Furniture,Storage,1.0,455.08,0.0,455.08,2022-04-07,San Jose,CA,22.0
+ORD-1530,Eva,Brown,West,Furnture,Tables,8.0,188.26,0.2,1204.86,2020-12-16,New York,NY,32.0
+ORD-1531,Hannah,Smith,South,Office Supplies,Phones,8.0,376.88,0.0,3015.04,2021-07-07,Jacksonville,FL,60.0
+ORD-1532,Chris,Davis,south,Furniture,Tables,2.0,449.01,0.0,898.02,2020-10-25,Dallas,TX,27.0
+ORD-1533,Alice,Davis,South,Furniture,Binders,7.0,423.83,0.0,2966.81,2023-04-30,LOS ANGELES,CA,34.0
+ORD-1534,Eva,Brown,East,Technology,Accessories,8.0,95.49,0.1,687.53,2020-03-04,Chicago,IL,51.0
+ORD-1535,Jane,Miller,West,Office Supplies,Storage,8.0,478.36,0.2,3061.5,2022-01-24,San Jose,CA,41.0
+ORD-1536,George,Smith,Central,Technology,Binders,7.0,191.45,0.2,1072.12,2022-02-08,New York,NY,27.0
+ORD-1537,Hannah,Johnson,East,Technology,Chairs,5.0,172.92,0.3,605.22,2023-05-23,Dallas,TX,
+ORD-1538,Hannah,Garcia,South,Technology,Storage,1.0,,0.2,28.72,2022-04-13,Chicago,IL,20.0
+ORD-1539,John,Smith,West,Furniture,Binders,9.0,245.66,0.1,1989.85,2020-06-14,Dallas,XX,54.0
+ORD-1540,David,Miller,South,Furniture,Phones,7.0,58.96,0.2,,2023-06-09,Chicago,XX,
+ORD-1541,Eva,Miller,Central,Office Supplies,Storage,2.0,128.03,0.1,230.45,2023-05-03,San Jose,CA,57.0
+ORD-1542,Fiona,Brown,SOUTH,Office Supplies,Storage,6.0,161.89,0.1,874.21,2021-05-20,Phoenix,XX,22.0
+ORD-1543,Hannah,Jones,South,Technology,Tables,2.0,405.37,,648.59,2023-09-19,Houston,TX,45.0
+ORD-1544,George,Smith,Central,Technology,Phones,1.0,438.37,0.3,306.86,2022-03-03,Austin,TX,61.0
+ORD-1545,Jane,Garcia,West,Technology,Chairs,7.0,154.72,0.0,1083.04,2023-08-20,Phoenix,AZ,31.0
+ORD-1546,Hannah,Smith,East ,Office Supplies,Accessories,2.0,430.06,0.0,860.12,2022-04-12,Houston,TX,56.0
+ORD-1547,Jane,Williams,West,Furniture,Binders,,429.33,0.2,686.93,2023-09-08,san jose,CA,
+ORD-1548,Chris,Jones,Central,Furniture,Electrnoics,5.0,,0.2,1534.0,2022-05-07,SAN JOSE,CA,25.0
+ORD-1549,Chris,Garcia,South,Technology,Binders,5.0,77.61,0.1,349.24,2023-11-17,San Jose,CA,54.0
+ORD-1550,David,Davis,West,Technology,Chairs,7.0,346.71,0.2,,2022-03-16,Houston,XX,
+ORD-1551,Alice,Garcia,East,Technology,Chairs,1.0,472.79,0.1,425.51,2023-03-18,New York,NY,29.0
+ORD-1552,Fiona,Johnson,Central,Technology,Storage,8.0,342.86,0.3,1920.02,2022-01-30,los angeles,CA,32.0
+ORD-1553,John,Brown,WEST,Office Supplies,Chairs,3.0,169.15,0.2,405.96,2022-04-12,Houston,TX,36.0
+ORD-1554,David,Johnson,,Furniture,Binders,4.0,252.79,0.0,1011.16,2023-11-29,Jacksonville,FL,65.0
+ORD-1555,Bob,Garcia,Central,Technology,Phones,9.0,324.63,0.0,2921.67,2020-10-09,Los Angeles,CA,63.0
+ORD-1556,John,Jones,East,Office Supplies,Phones,4.0,257.73,0.2,824.74,2023-10-17,Jacksonville,FL,45.0
+ORD-1557,Eva,Smith,Central,Technology,Electrnoics,5.0,64.38,0.1,289.71,2021-01-13,Chicago,IL,24.0
+ORD-1558,George,Davis,South,Technology,Accessories,7.0,159.47,0.0,1116.29,2020-07-16,Austin,TX,57.0
+ORD-1559,Bob,Smith,west,Furniture,Binders,4.0,402.19,0.1,1447.88,2022-10-11,Austin,TX,24.0
+ORD-1560,Bob,Jones,East,Technology,Binders,1.0,431.4,0.2,345.12,2022-10-20,Austin,TX,47.0
+ORD-1561,David,Garcia,Central,Furniture,Chairs,9.0,72.96,0.2,525.31,2021-07-09,San Diego,CA,35.0
+ORD-1562,Alice,Miller,East,Furniture,Binders,4.0,476.43,0.0,1905.72,2020-12-21,Houston,TX,41.0
+ORD-1563,David,Smith,East,Furniture,Tables,9.0,167.77,0.2,1207.94,2023-12-23,New York,NY,23.0
+ORD-1564,Eva,Miller,west,Office Supplies,Accessories,6.0,332.85,0.3,1397.97,2022-11-06,Chicago,IL,21.0
+ORD-1565,Hannah,Smith,South,Office Supplies,Chairs,1.0,377.15,0.3,264.0,2021-09-30,San Jose,CA,20.0
+ORD-1566,Hannah,Smith,East ,Furnture,Tables,3.0,406.91,0.0,1220.73,2021-01-13,Houston,XX,64.0
+ORD-1567,Alice,Davis,Central,Technology,Storage,2.0,473.15,,662.41,2021-11-10,Jacksonville,FL,23.0
+ORD-1568,Eva,Brown,Central,Furniture,Phones,9.0,159.9,0.1,1295.19,2021-05-20,Jacksonville,FL,43.0
+ORD-1569,Alice,Brown,South,Technology,Storage,,429.96,0.0,429.96,2022-06-17,Los Angeles,CA,61.0
+ORD-1570,Jane,Williams,Central,Furnture,Phones,,70.19,0.0,631.71,2020-03-16,San Jose,CA,55.0
+ORD-1571,Hannah,Johnson,South,Technology,Storage,9.0,354.0,0.1,2867.4,2020-08-18,San Diego,CA,28.0
+ORD-1572,Bob,Jones,Central ,Office Supplies,Binders,8.0,,0.3,2084.77,2022-08-19,Jacksonville,FL,46.0
+ORD-1573,Fiona,Jones,West,Technology,Tables,8.0,340.47,0.3,1906.63,2023-06-25,Austin,TX,37.0
+ORD-1574,George,Jones,East,Furniture,Phones,1.0,129.9,0.3,90.93,2020-10-28,LOS ANGELES,CA,27.0
+ORD-1575,Eva,Williams,WEST ,Office Supplies,Chairs,8.0,,0.0,3497.28,2021-12-26,Phoenix,AZ,43.0
+ORD-1576,John,Brown,East,Technology,Tables,3.0,88.58,0.0,265.74,2020-08-02,Dallas,TX,65.0
+ORD-1577,Alice,Garcia,east,Technology,Chairs,,31.55,0.3,154.6,2023-03-27,Los Angeles,XX,44.0
+ORD-1578,George,Miller,East,Technology,Tables,1.0,360.15,0.2,288.12,2020-03-09,Los Angeles,CA,31.0
+ORD-1579,John,Davis,West,Technology,Tables,1.0,240.36,0.3,168.25,2021-01-27,Jacksonville,FL,53.0
+ORD-1580,George,Miller,East,Technology,Storage,5.0,425.3,0.1,1913.85,2023-01-13,Houston,TX,29.0
+ORD-1581,Fiona,Garcia,West,Office Supplies,Phones,5.0,194.78,0.0,973.9,2020-09-23,San Jose,CA,40.0
+ORD-1582,John,Davis,South,Office Supplies,Phones,8.0,88.3,0.1,635.76,2022-12-28,Phoenix,AZ,38.0
+ORD-1583,David,Williams,Central,Furnture,Tables,7.0,,0.1,2639.95,2021-09-02,Austin,TX,25.0
+ORD-1584,Chris,Garcia,Central ,Office Supplies,Binders,8.0,276.71,0.0,2213.68,2023-10-02,Houston,TX,56.0
+ORD-1585,David,Jones,East,Furniture,Binders,6.0,98.65,,473.52,2022-10-05,CHICAGO,IL,26.0
+ORD-1586,Hannah,Johnson,West,Office Supplies,Chairs,6.0,361.59,0.3,1518.68,2022-08-19,Jacksonville,FL,41.0
+ORD-1587,Chris,Smith,Central,Technology,Chairs,2.0,258.0,0.1,464.4,2021-12-28,San Jose,CA,48.0
+ORD-1588,David,Miller,WEST,Technology,Storage,6.0,304.13,0.0,1824.78,2021-11-03,New York,NY,42.0
+ORD-1589,Chris,Brown,West,Office Supplies,Tables,5.0,233.14,0.1,1049.13,2021-02-26,Austin,TX,34.0
+ORD-1590,Chris,Brown,East,Furnture,Chairs,3.0,415.21,0.3,871.94,2023-04-12,Houston,TX,59.0
+ORD-1591,Bob,Williams,Central,Furnture,Chairs,6.0,415.63,0.2,1995.02,2020-04-24,Austin,TX,46.0
+ORD-1592,Alice,Davis,EAST,Technology,Accessories,8.0,356.15,0.2,,2020-08-07,San Jose,CA,
+ORD-1593,Alice,Brown,east,Furniture,Tables,9.0,,0.2,411.62,2020-01-31,Chicago,IL,38.0
+ORD-1594,Bob,Jones,Central,Furniture,Storage,1.0,420.23,0.0,420.23,2023-09-28,Chicago,IL,25.0
+ORD-1595,George,Miller,Central,Office Supplies,Chairs,,337.15,0.0,1011.45,2023-11-01,Austin,TX,31.0
+ORD-1596,Jane,Garcia,South,Office Supplies,Storage,3.0,350.03,0.2,840.07,2023-02-27,Chicago,IL,56.0
+ORD-1597,George,Jones,South,Office Supplies,Phones,8.0,184.68,0.3,,2021-09-08,Houston,TX,33.0
+ORD-1598,John,Williams,West,Technology,Storage,1.0,440.24,0.3,308.17,2021-06-22,Austin,TX,35.0
+ORD-1599,John,Jones,Central,Office Supplies,Binders,5.0,364.06,0.0,1820.3,2022-01-08,Houston,TX,48.0
+ORD-1600,Chris,Garcia,South,Furniture,Electrnoics,3.0,60.73,0.2,145.75,2022-10-22,Chicago,IL,28.0
+ORD-1601,David,Johnson,West,Technology,Storage,2.0,206.85,0.3,289.59,2022-05-20,San Diego,CA,55.0
+ORD-1602,David,Williams,West,Office Supplies,Binders,,443.76,,2485.06,2020-04-10,Dallas,TX,37.0
+ORD-1603,Alice,Johnson,West,Technology,Phones,3.0,28.36,0.3,59.56,2022-12-17,New York,NY,
+ORD-1604,Eva,Smith,South,Technology,Tables,7.0,480.9,0.0,3366.3,2023-11-13,Jacksonville,FL,62.0
+ORD-1605,George,Johnson,,Office Supplies,Binders,1.0,,,272.95,2021-11-22,San Jose,CA,21.0
+ORD-1606,Hannah,Smith,,Technology,Binders,6.0,317.53,,1714.66,2022-07-29,NEW YORK,NY,37.0
+ORD-1607,Fiona,Smith,West,Furniture,Storage,3.0,138.93,0.2,333.43,2020-12-06,Houston,TX,48.0
+ORD-1608,David,Johnson,SOUTH,Furniture,Phones,8.0,128.15,0.2,820.16,2022-05-10,Dallas,TX,37.0
+ORD-1609,Fiona,Williams,South,Technology,Tables,6.0,471.32,0.0,2827.92,2022-11-09,DALLAS,TX,28.0
+ORD-1610,Chris,Davis,East ,Furnture,Storage,2.0,152.64,,213.7,2023-07-02,San Diego,CA,18.0
+ORD-1611,Fiona,Garcia,east,Technology,Storage,6.0,388.88,0.3,1633.3,2023-09-02,Phoenix,AZ,61.0
+ORD-1612,Hannah,Jones,SOUTH,Furnture,Accessories,7.0,199.6,0.0,1397.2,2020-02-07,phoenix,AZ,35.0
+ORD-1613,Bob,Jones,,Technology,Electrnoics,5.0,73.93,0.0,369.65,2021-10-21,Houston,TX,56.0
+ORD-1614,Hannah,Garcia,East,Furnture,Tables,3.0,,0.0,30.9,2023-11-10,Dallas,TX,61.0
+ORD-1615,Fiona,Miller,South,Furniture,Phones,4.0,274.41,0.0,,2022-07-16,San Diego,CA,50.0
+ORD-1616,Hannah,Miller,east,Technology,Tables,4.0,488.01,0.0,1952.04,2022-11-15,Jacksonville,FL,53.0
+ORD-1617,Jane,Smith,Central,Technology,Phones,,187.72,0.1,1013.69,2021-03-29,Jacksonville,FL,35.0
+ORD-1618,Chris,Smith,West,Furnture,Storage,1.0,181.81,0.2,145.45,2023-09-08,New York,NY,64.0
+ORD-1619,George,Williams,East,Office Supplies,Storage,,175.33,0.2,561.06,2022-01-06,Austin,TX,48.0
+ORD-1620,Bob,Brown,Central,Furniture,Chairs,4.0,262.67,0.2,840.54,2022-03-29,SAN JOSE,CA,52.0
+ORD-1621,David,Johnson,South,Furnture,Electrnoics,1.0,223.13,0.3,156.19,2022-02-11,San Diego,CA,56.0
+ORD-1622,John,Smith,east,Furniture,Accessories,9.0,440.56,0.1,3568.54,2020-01-13,Austin,TX,55.0
+ORD-1623,George,Jones,east,Office Supplies,Phones,4.0,255.23,0.2,816.74,2022-07-03,Chicago,IL,32.0
+ORD-1624,John,Williams,South,Furniture,Accessories,7.0,256.34,0.3,1256.07,2022-07-09,JACKSONVILLE,XX,64.0
+ORD-1625,Chris,Johnson,West,Furniture,Electrnoics,3.0,73.49,0.1,198.42,2022-04-04,Houston,TX,23.0
+ORD-1626,Bob,Williams,South,Furniture,Binders,3.0,491.46,0.1,1326.94,2021-01-05,San Diego,CA,25.0
+ORD-1627,Alice,Johnson,East,Furnture,Phones,8.0,128.74,0.3,720.94,2023-08-07,Dallas,TX,57.0
+ORD-1628,David,Johnson,South,Technology,Tables,8.0,,0.1,297.5,2020-11-27,Los Angeles,CA,39.0
+ORD-1629,Jane,Garcia,Central,Furniture,Binders,1.0,333.26,0.3,233.28,2020-09-17,Los Angeles,CA,18.0
+ORD-1630,Alice,Smith,,Technology,Storage,2.0,299.71,0.2,479.54,2023-05-13,JACKSONVILLE,FL,30.0
+ORD-1631,Chris,Davis,East,Furniture,Chairs,8.0,210.5,0.3,1178.8,2021-11-27,San Diego,CA,41.0
+ORD-1632,George,Williams,South,Technology,Binders,1.0,213.99,0.1,192.59,2021-11-17,Austin,TX,38.0
+ORD-1633,Jane,Davis,West,Office Supplies,Binders,8.0,393.61,0.2,,2022-08-07,Austin,XX,
+ORD-1634,Hannah,Williams,South,Furnture,Electrnoics,8.0,101.88,0.2,652.03,2021-01-21,San Diego,CA,60.0
+ORD-1635,Fiona,Garcia,,Furniture,Phones,2.0,,0.0,822.06,2022-03-31,San Jose,XX,21.0
+ORD-1636,Jane,Jones,central ,Technology,Tables,4.0,326.13,0.0,1304.52,2021-04-12,Jacksonville,FL,24.0
+ORD-1637,Chris,Davis,West,Office Supplies,Storage,6.0,,0.1,1146.91,2023-12-09,Chicago,IL,29.0
+ORD-1638,Eva,Jones,South,Furniture,Tables,9.0,231.72,0.3,1459.84,2020-03-09,New York,NY,30.0
+ORD-1639,Fiona,Miller,East,Furniture,Phones,8.0,132.04,0.3,739.42,2023-02-01,San Diego,CA,61.0
+ORD-1640,John,Smith,West,Office Supplies,Binders,8.0,377.3,0.1,2716.56,2023-03-30,San Jose,CA,33.0
+ORD-1641,David,Smith,Central,Furnture,Tables,7.0,258.87,0.2,1449.67,2020-07-18,Los Angeles,CA,23.0
+ORD-1642,John,Brown,West,Furnture,Electrnoics,9.0,163.82,0.1,1326.94,2020-08-03,Austin,TX,31.0
+ORD-1643,Jane,Garcia,West,Technology,Chairs,,300.04,0.1,540.07,2020-07-30,Houston,TX,65.0
+ORD-1644,John,Jones,West,Technology,Storage,3.0,497.89,0.2,,2021-05-22,jacksonville,FL,48.0
+ORD-1645,Chris,Johnson,CENTRAL,Technology,Phones,8.0,220.45,0.3,1234.52,2020-01-16,Austin,TX,53.0
+ORD-1646,Hannah,Williams,South,Furniture,Storage,6.0,460.74,0.1,2488.0,2022-06-02,Chicago,IL,54.0
+ORD-1647,George,Smith,West,Furnture,Storage,9.0,175.78,0.3,1107.41,2020-11-27,San Jose,CA,58.0
+ORD-1648,David,Davis,West,Furniture,Accessories,4.0,32.09,0.1,115.52,2021-12-17,Los Angeles,CA,52.0
+ORD-1649,John,Williams,East,Office Supplies,Storage,8.0,,0.2,679.04,2021-07-04,Chicago,IL,27.0
+ORD-1650,John,Williams,central,Technology,Accessories,3.0,212.25,0.2,509.4,2022-07-30,New York,NY,34.0
+ORD-1651,Jane,Brown,West,Technology,Electrnoics,3.0,113.72,0.0,341.16,2020-09-12,Phoenix,AZ,59.0
+ORD-1652,George,Jones,Central,Office Supplies,Chairs,8.0,5.11,0.2,32.7,2022-09-18,Houston,TX,47.0
+ORD-1653,Alice,Smith,west,Office Supplies,Storage,5.0,457.93,0.0,2289.65,2021-12-28,New York,NY,61.0
+ORD-1654,John,Williams,South,Furniture,Chairs,3.0,422.72,0.1,1141.34,2022-05-29,Jacksonville,FL,24.0
+ORD-1655,Chris,Smith,South,Technology,Phones,1.0,372.43,0.3,260.7,2022-03-25,austin,TX,35.0
+ORD-1656,Eva,Johnson,West,Furniture,Accessories,3.0,88.07,0.2,,2023-04-10,Dallas,TX,36.0
+ORD-1657,David,Brown,South,Furniture,Accessories,9.0,64.58,,464.98,2021-10-10,Dallas,TX,32.0
+ORD-1658,John,Johnson,West,Furniture,Storage,5.0,38.46,0.2,153.84,2022-09-26,Los Angeles,CA,56.0
+ORD-1659,Chris,Smith,South,Technology,Chairs,2.0,,,654.1,2021-04-15,SAN DIEGO,CA,61.0
+ORD-1660,Chris,Miller,,Furniture,Tables,7.0,464.76,0.0,3253.32,2023-11-08,Austin,TX,39.0
+ORD-1661,David,Davis,East,Furniture,Accessories,2.0,218.12,0.1,392.62,2021-11-20,Dallas,TX,56.0
+ORD-1662,Alice,Smith,,Furnture,Storage,,63.97,,179.12,2021-11-30,San Jose,CA,59.0
+ORD-1663,Chris,Jones,Central,Furniture,Storage,7.0,258.63,0.1,1629.37,2021-05-21,Phoenix,AZ,47.0
+ORD-1664,Eva,Williams,Central,Furniture,Phones,4.0,,0.3,497.48,2022-09-18,Los Angeles,CA,37.0
+ORD-1665,Chris,Williams,East,Furniture,Binders,7.0,190.54,0.2,1067.02,2022-10-06,Houston,TX,49.0
+ORD-1666,Chris,Johnson,Central,Technology,Binders,,312.56,0.3,1531.54,2022-03-14,New York,NY,59.0
+ORD-1667,Chris,Davis,south ,Furniture,Accessories,1.0,360.77,0.3,252.54,2022-04-10,New York,NY,42.0
+ORD-1668,Hannah,Brown,West,Office Supplies,Phones,6.0,,0.0,358.5,2023-09-10,Dallas,TX,40.0
+ORD-1669,Hannah,Miller,West,Furniture,Phones,9.0,22.62,0.3,142.51,2020-08-01,Los Angeles,CA,22.0
+ORD-1670,Alice,Garcia,west,Furniture,Phones,2.0,497.19,0.3,696.07,2023-05-16,DALLAS,TX,58.0
+ORD-1671,John,Davis,East,Technology,Accessories,3.0,120.2,0.1,,2020-06-17,New York,NY,47.0
+ORD-1672,Chris,Williams,Central,Technology,Binders,5.0,31.65,0.2,126.6,2023-09-15,Jacksonville,FL,65.0
+ORD-1673,George,Jones,South,Office Supplies,Phones,9.0,,0.1,801.82,2023-07-27,Chicago,IL,56.0
+ORD-1674,John,Davis,South,Office Supplies,Chairs,4.0,24.28,0.1,87.41,2022-09-04,Austin,TX,44.0
+ORD-1675,Alice,Johnson,East,Technology,Storage,1.0,198.95,0.2,159.16,2023-08-21,Los Angeles,CA,59.0
+ORD-1676,Bob,Johnson,South,Technology,Storage,4.0,402.19,0.2,1287.01,2020-05-25,San Jose,CA,54.0
+ORD-1677,John,Garcia,South,Furniture,Tables,6.0,173.92,0.3,730.46,2021-05-30,Dallas,TX,24.0
+ORD-1678,John,Jones,South,Technology,Tables,5.0,224.87,0.3,787.04,2023-01-18,Dallas,TX,22.0
+ORD-1679,Fiona,Brown,south,Office Supplies,Accessories,1.0,339.42,0.0,339.42,2021-03-28,San Diego,CA,
+ORD-1680,Jane,Davis,Central,Furniture,Accessories,4.0,256.9,0.1,924.84,2020-02-29,Phoenix,AZ,59.0
+ORD-1681,Fiona,Jones,South,Office Supplies,Storage,6.0,431.42,0.2,2070.82,2023-08-27,Houston,TX,25.0
+ORD-1682,Eva,Brown,West,Furniture,Chairs,4.0,433.69,0.3,1214.33,2021-06-11,dallas,TX,26.0
+ORD-1683,Hannah,Jones,,Technology,Binders,9.0,9.91,0.2,71.35,2023-06-04,San Jose,CA,28.0
+ORD-1684,Hannah,Jones,CENTRAL,Furnture,Binders,5.0,390.13,0.3,1365.46,2022-10-20,Houston,TX,39.0
+ORD-1685,Jane,Smith,South,Furniture,Electrnoics,8.0,233.06,0.0,1864.48,2021-04-18,Phoenix,AZ,51.0
+ORD-1686,David,Johnson,central,Furniture,Chairs,9.0,494.48,0.0,4450.32,2022-01-26,San Diego,CA,52.0
+ORD-1687,David,Davis,South,Technology,Accessories,5.0,244.2,0.2,976.8,2022-02-20,Dallas,TX,30.0
+ORD-1688,Alice,Jones,West,Technology,Binders,6.0,493.51,0.0,2961.06,2023-01-07,Houston,TX,28.0
+ORD-1689,Jane,Davis,East,Technology,Accessories,1.0,378.51,0.2,302.81,2021-03-08,Houston,TX,49.0
+ORD-1690,John,Garcia,South,Office Supplies,Phones,,128.06,0.3,627.49,2023-03-22,Jacksonville,FL,59.0
+ORD-1691,David,Jones,SOUTH ,Furniture,Accessories,4.0,271.51,0.1,977.44,2021-02-04,Houston,TX,
+ORD-1692,Chris,Williams,south,Technology,Storage,2.0,496.11,0.0,992.22,2023-07-26,New York,NY,55.0
+ORD-1693,George,Johnson,South,Office Supplies,Accessories,5.0,429.48,0.3,1503.18,2020-02-26,Phoenix,AZ,18.0
+ORD-1694,John,Williams,East,Office Supplies,Storage,,53.2,0.1,143.64,2022-09-29,San Jose,CA,63.0
+ORD-1695,Eva,Davis,East,Office Supplies,Electrnoics,6.0,354.65,0.1,1915.11,2020-07-04,San Diego,CA,41.0
+ORD-1696,Chris,Davis,West,Technology,Binders,8.0,176.06,0.1,1267.63,2021-02-01,Phoenix,AZ,60.0
+ORD-1697,Chris,Johnson,East,Technology,Tables,7.0,8.46,0.3,41.45,2021-08-27,Chicago,IL,57.0
+ORD-1698,Jane,Davis,South,Furniture,Tables,3.0,204.72,0.3,429.91,2022-02-26,New York,NY,39.0
+ORD-1699,Alice,Williams,West,Furniture,Binders,8.0,,0.2,775.68,2020-06-06,San Diego,CA,20.0
+ORD-1700,Eva,Jones,West,Technology,Tables,2.0,410.34,0.1,,2023-10-14,Chicago,IL,31.0
+ORD-1701,David,Jones,west,Office Supplies,Accessories,9.0,171.98,0.1,1393.04,2021-08-11,Houston,TX,19.0
+ORD-1702,Jane,Smith,South,Office Supplies,Chairs,4.0,414.62,0.1,1492.63,2021-04-10,Phoenix,AZ,49.0
+ORD-1703,David,Garcia,central,Office Supplies,Chairs,,5.3,0.2,4.24,2021-03-21,San Jose,CA,65.0
+ORD-1704,Jane,Davis,South,Furniture,Binders,8.0,157.37,0.1,1133.06,2022-03-11,San Diego,CA,55.0
+ORD-1705,Jane,Williams,East,Office Supplies,Tables,7.0,124.38,0.3,609.46,2023-01-01,Austin,TX,50.0
+ORD-1706,Jane,Davis,EAST,Furniture,Accessories,5.0,120.62,0.1,542.79,2022-07-17,chicago,IL,63.0
+ORD-1707,Alice,Davis,South,Furniture,Chairs,5.0,38.75,0.0,193.75,2020-01-17,Jacksonville,FL,59.0
+ORD-1708,Jane,Brown,South,Office Supplies,Electrnoics,7.0,97.63,0.3,478.39,2021-12-31,New York,NY,23.0
+ORD-1709,Bob,Smith,West,Office Supplies,Phones,5.0,280.0,0.2,1120.0,2020-11-21,New York,NY,
+ORD-1710,George,Williams,South,Technology,Phones,8.0,149.22,0.1,1074.38,2022-09-21,Jacksonville,FL,56.0
+ORD-1711,David,Williams,West,Technology,Electrnoics,6.0,211.61,0.0,1269.66,2021-09-04,New York,NY,42.0
+ORD-1712,John,Davis,East,Office Supplies,Binders,5.0,191.55,0.2,766.2,2021-06-29,LOS ANGELES,CA,51.0
+ORD-1713,Fiona,Smith,west,Furniture,Electrnoics,9.0,438.57,0.2,3157.7,2021-08-18,Los Angeles,CA,28.0
+ORD-1714,Eva,Jones,South,Furniture,Storage,2.0,453.12,0.3,634.37,2022-07-09,San Diego,CA,63.0
+ORD-1715,Hannah,Williams,East,Furniture,Accessories,1.0,249.01,0.2,199.21,2022-04-21,Austin,XX,54.0
+ORD-1716,Alice,Jones,Central,Furniture,Chairs,8.0,168.43,0.2,1077.95,2023-05-10,San Jose,CA,58.0
+ORD-1717,John,Smith,West,Furniture,Chairs,3.0,57.87,0.2,138.89,2020-12-09,Houston,TX,24.0
+ORD-1718,Chris,Jones,East,Technology,Chairs,7.0,476.93,0.2,2670.81,2022-05-08,Los Angeles,CA,63.0
+ORD-1719,Bob,Johnson,West ,Office Supplies,Binders,8.0,34.81,0.1,250.63,2023-11-24,Chicago,IL,65.0
+ORD-1720,Hannah,Brown,east,Technology,Phones,6.0,152.34,0.1,822.64,2023-05-26,Jacksonville,FL,
+ORD-1721,Fiona,Miller,East,Furniture,Chairs,9.0,152.54,0.1,,2021-03-20,Phoenix,AZ,65.0
+ORD-1722,John,Williams,WEST,Furniture,Chairs,7.0,163.6,0.1,1030.68,2020-08-09,austin,TX,56.0
+ORD-1723,Hannah,Garcia,Central,Furniture,Tables,5.0,86.32,0.0,431.6,2023-11-07,San Jose,CA,27.0
+ORD-1724,John,Brown,East,Furniture,Binders,8.0,392.66,0.1,2827.15,2021-08-14,Chicago,IL,38.0
+ORD-1725,Bob,Miller,East,Office Supplies,Accessories,2.0,,0.2,105.02,2022-10-27,Austin,TX,23.0
+ORD-1726,Fiona,Jones,East,Furniture,Chairs,7.0,319.28,0.1,2011.46,2023-07-19,Jacksonville,FL,18.0
+ORD-1727,Chris,Williams,CENTRAL,Office Supplies,Tables,,66.3,0.1,238.68,2022-10-14,Chicago,IL,51.0
+ORD-1728,Jane,Jones,Central,Furniture,Storage,9.0,39.92,0.3,251.5,2020-01-16,Jacksonville,FL,31.0
+ORD-1729,David,Johnson,South,Office Supplies,Accessories,1.0,455.17,0.2,364.14,2023-12-18,San Jose,CA,53.0
+ORD-1730,Chris,Smith,,Technology,Chairs,7.0,99.11,0.1,624.39,2021-06-07,New York,NY,44.0
+ORD-1731,Jane,Williams,Central,Furniture,Chairs,6.0,411.52,0.1,2222.21,2022-03-13,houston,TX,
+ORD-1732,Alice,Miller,West,Office Supplies,Tables,8.0,274.59,0.1,1977.05,2020-01-21,Houston,TX,23.0
+ORD-1733,George,Miller,South,Technology,Binders,5.0,43.54,0.0,217.7,2020-08-15,Dallas,TX,48.0
+ORD-1734,Eva,Johnson,West,Furniture,Chairs,1.0,477.95,0.1,430.16,2022-10-04,Los Angeles,CA,34.0
+ORD-1735,Eva,Johnson,Central,Furnture,Storage,1.0,127.25,0.3,89.07,2023-08-04,San Diego,CA,
+ORD-1736,David,Davis,West,Furniture,Chairs,9.0,430.52,0.2,3099.74,2022-03-19,Phoenix,AZ,53.0
+ORD-1737,Fiona,Williams,Central,Office Supplies,Storage,,88.56,0.2,425.09,2023-03-03,Jacksonville,FL,38.0
+ORD-1738,Bob,Jones,West,Office Supplies,Accessories,5.0,427.7,0.1,1924.65,2023-07-30,Dallas,TX,44.0
+ORD-1739,Fiona,Garcia,,Technology,Accessories,1.0,11.55,0.1,,2021-02-07,Dallas,TX,
+ORD-1740,Bob,Miller,Central,Office Supplies,Phones,6.0,258.33,0.1,1394.98,2022-12-25,dallas,TX,45.0
+ORD-1741,Fiona,Miller,West,Office Supplies,Phones,6.0,385.87,0.2,,2021-03-12,Jacksonville,FL,33.0
+ORD-1742,George,Johnson,South,Furniture,Storage,3.0,467.72,0.2,1122.53,2022-04-08,San Jose,CA,52.0
+ORD-1743,Alice,Brown,East,Furniture,Binders,8.0,455.06,,3640.48,2022-07-22,Jacksonville,FL,
+ORD-1744,Alice,Johnson,South,Furniture,Chairs,1.0,410.71,0.3,287.5,2020-09-15,Houston,TX,52.0
+ORD-1745,Jane,Garcia,West,Furniture,Chairs,1.0,444.65,0.0,444.65,2020-04-12,Jacksonville,FL,62.0
+ORD-1746,Hannah,Jones,South,Furniture,Phones,6.0,103.61,0.3,435.16,2022-09-19,San Jose,CA,36.0
+ORD-1747,Alice,Jones,Central,Furniture,Storage,1.0,145.67,0.0,145.67,2022-02-07,Austin,TX,38.0
+ORD-1748,Alice,Brown,east,Furniture,Chairs,6.0,148.04,0.2,710.59,2023-01-29,houston,TX,50.0
+ORD-1749,Chris,Miller,West,Technology,Chairs,1.0,191.64,0.0,191.64,2023-05-06,New York,NY,40.0
+ORD-1750,Chris,Johnson,West,Technology,Electrnoics,6.0,199.69,0.3,838.7,2022-03-23,Chicago,IL,23.0
+ORD-1751,Jane,Davis,West,Technology,Tables,3.0,274.55,0.1,741.29,2020-08-13,New York,NY,49.0
+ORD-1752,Hannah,Jones,EAST,Technology,Phones,8.0,,0.3,471.18,2022-07-31,San Diego,CA,
+ORD-1753,David,Garcia,CENTRAL,Furniture,Phones,6.0,347.17,0.1,1874.72,2021-04-07,New York,NY,20.0
+ORD-1754,Chris,Williams,West,Technology,Tables,1.0,87.95,0.2,70.36,2020-08-24,Houston,TX,52.0
+ORD-1755,David,Smith,South,Furniture,Chairs,5.0,158.6,0.3,555.1,2022-11-15,New York,NY,33.0
+ORD-1756,John,Smith,West,Technology,Binders,8.0,254.16,0.0,2033.28,2023-02-18,Los Angeles,CA,59.0
+ORD-1757,Chris,Smith,West,Office Supplies,Binders,3.0,399.24,0.3,838.4,2021-05-20,New York,NY,42.0
+ORD-1758,George,Davis,West,Technology,Phones,6.0,371.04,0.1,2003.62,2023-04-20,Phoenix,AZ,34.0
+ORD-1759,Hannah,Miller,WEST,Technology,Binders,5.0,324.54,0.2,1298.16,2022-03-24,San Diego,CA,56.0
+ORD-1760,Jane,Johnson,Central,Furniture,Accessories,6.0,82.11,0.0,492.66,2022-02-05,Chicago,IL,30.0
+ORD-1761,John,Brown,south,Technology,Tables,1.0,275.79,0.3,193.05,2021-09-25,San Jose,CA,45.0
+ORD-1762,Hannah,Davis,Central,Office Supplies,Chairs,7.0,48.29,0.1,304.23,2023-08-31,Phoenix,AZ,28.0
+ORD-1763,George,Davis,south,Furniture,Accessories,9.0,191.79,0.0,1726.11,2022-09-17,Phoenix,AZ,27.0
+ORD-1764,Hannah,Jones,WEST,Furniture,Tables,2.0,209.69,0.2,335.5,2021-09-09,Phoenix,AZ,56.0
+ORD-1765,George,Williams,East,Technology,Electrnoics,,24.71,0.0,123.55,2020-09-29,San Jose,CA,41.0
+ORD-1766,George,Davis,Central ,Furniture,Phones,4.0,140.62,0.2,449.98,2020-08-19,Los Angeles,CA,55.0
+ORD-1767,David,Garcia,east,Furniture,Binders,,478.05,0.0,2868.3,2023-12-14,Los Angeles,CA,41.0
+ORD-1768,Fiona,Williams,Central ,Furniture,Storage,6.0,477.05,0.3,2003.61,2022-02-06,SAN JOSE,CA,50.0
+ORD-1769,John,Garcia,West,Furniture,Binders,2.0,179.4,,322.92,2021-05-10,Austin,TX,34.0
+ORD-1770,Hannah,Miller,Central ,Furniture,Accessories,2.0,26.33,0.3,36.86,2022-11-13,Jacksonville,FL,61.0
+ORD-1771,Bob,Johnson,West,Furniture,Chairs,,93.65,0.3,262.22,2023-02-06,Jacksonville,FL,
+ORD-1772,John,Smith,central,Office Supplies,Chairs,,199.15,0.2,159.32,2021-05-16,Los Angeles,CA,52.0
+ORD-1773,Fiona,Davis,West,Technology,Chairs,9.0,474.15,0.2,3413.88,2020-01-25,Houston,TX,23.0
+ORD-1774,John,Johnson,west,Office Supplies,Binders,7.0,74.89,0.2,,2023-04-25,san jose,CA,33.0
+ORD-1775,Alice,Miller,South,Furniture,Storage,7.0,382.94,0.3,1876.41,2020-10-14,Los Angeles,CA,62.0
+ORD-1776,Bob,Brown,WEST,Furniture,Chairs,3.0,58.8,0.0,176.4,2020-12-03,Houston,TX,45.0
+ORD-1777,Fiona,Brown,South,Technology,Storage,3.0,490.72,0.0,1472.16,2022-11-26,Jacksonville,FL,58.0
+ORD-1778,David,Miller,West ,Office Supplies,Electrnoics,1.0,193.9,0.3,135.73,2020-05-16,New York,NY,49.0
+ORD-1779,Hannah,Garcia,East,Technology,Accessories,3.0,388.74,0.3,816.35,2021-05-22,Los Angeles,CA,43.0
+ORD-1780,Eva,Jones,west,Office Supplies,Storage,3.0,174.58,0.1,,2020-08-14,San Diego,CA,28.0
+ORD-1781,Fiona,Jones,East,Furniture,Accessories,4.0,315.7,0.2,,2020-11-15,New York,NY,42.0
+ORD-1782,Jane,Garcia,East,Technology,Binders,4.0,100.05,0.2,320.16,2022-07-04,New York,NY,48.0
+ORD-1783,Hannah,Brown,West,Technology,Binders,3.0,77.28,0.3,162.29,2023-04-20,Los Angeles,CA,38.0
+ORD-1784,Fiona,Brown,East,Furniture,Electrnoics,8.0,469.34,0.3,2628.3,2020-03-26,Houston,TX,62.0
+ORD-1785,Alice,Davis,South,Technology,Binders,8.0,459.24,0.0,3673.92,2022-07-14,San Diego,CA,20.0
+ORD-1786,Eva,Brown,Central,Office Supplies,Binders,1.0,444.3,0.3,,2020-02-22,Houston,TX,29.0
+ORD-1787,Alice,Johnson,West,Furnture,Tables,7.0,314.59,0.0,2202.13,2022-05-09,Phoenix,AZ,57.0
+ORD-1788,Eva,Brown,East,Office Supplies,Chairs,2.0,405.09,0.3,,2022-05-16,Houston,TX,63.0
+ORD-1789,Jane,Williams,West,Office Supplies,Phones,1.0,39.17,0.1,35.25,2023-06-12,Houston,TX,58.0
+ORD-1790,Hannah,Davis,South,Furniture,Phones,3.0,170.72,0.1,460.94,2021-03-08,Austin,TX,42.0
+ORD-1791,David,Smith,West,Technology,Phones,4.0,160.28,0.0,641.12,2022-09-25,Dallas,TX,34.0
+ORD-1792,Alice,Brown,,Office Supplies,Tables,6.0,319.64,0.2,1534.27,2020-04-09,Chicago,IL,55.0
+ORD-1793,Alice,Garcia,east,Furniture,Accessories,5.0,181.2,0.1,815.4,2022-09-16,Dallas,TX,
+ORD-1794,George,Smith,South ,Technology,Binders,4.0,78.51,0.0,314.04,2021-08-21,San Diego,CA,53.0
+ORD-1795,Eva,Johnson,Central,Technology,Chairs,,300.25,0.3,1681.4,2021-02-06,San Diego,CA,36.0
+ORD-1796,Chris,Garcia,Central,Furniture,Storage,4.0,408.12,0.3,1142.74,2021-01-30,San Jose,CA,61.0
+ORD-1797,Hannah,Smith,East,Furnture,Accessories,2.0,194.15,0.0,388.3,2021-02-18,Houston,TX,19.0
+ORD-1798,Eva,Garcia,West,Office Supplies,Binders,3.0,70.47,0.2,169.13,2022-07-27,New York,NY,34.0
+ORD-1799,George,Johnson,East,Technology,Tables,6.0,102.36,0.0,614.16,2021-11-07,Dallas,TX,47.0
+ORD-1800,John,Davis,East ,Technology,Binders,,122.55,0.0,980.4,2021-04-07,San Jose,CA,64.0
+ORD-1801,Eva,Williams,East,Furniture,Binders,8.0,153.45,0.1,1104.84,2021-06-24,Phoenix,AZ,27.0
+ORD-1802,David,Johnson,West,Technology,Tables,9.0,323.18,0.0,2908.62,2023-10-19,Chicago,IL,52.0
+ORD-1803,Hannah,Johnson,South,Office Supplies,Phones,7.0,302.47,0.0,2117.29,2023-02-27,Houston,TX,53.0
+ORD-1804,George,Garcia,east,Technology,Phones,2.0,349.56,,489.38,2020-03-24,San Jose,XX,50.0
+ORD-1805,John,Davis,West,Furniture,Chairs,8.0,184.44,0.1,1327.97,2020-09-27,Dallas,TX,
+ORD-1806,Bob,Miller,South,Furniture,Chairs,7.0,412.88,0.3,2023.11,2020-08-31,Phoenix,AZ,35.0
+ORD-1807,George,Jones,East,Office Supplies,Phones,8.0,106.02,,593.71,2021-01-22,Austin,TX,21.0
+ORD-1808,Bob,Brown,Central,Office Supplies,Accessories,3.0,237.18,0.2,569.23,2020-08-01,Jacksonville,FL,64.0
+ORD-1809,Hannah,Brown,South,Technology,Storage,7.0,401.46,0.2,2248.18,2022-03-28,Chicago,IL,44.0
+ORD-1810,Alice,Williams,East,Technology,Binders,9.0,94.18,,762.86,2023-04-04,San Diego,CA,42.0
+ORD-1811,George,Williams,South,Furniture,Storage,3.0,59.38,0.1,,2020-02-28,Austin,TX,45.0
+ORD-1812,Jane,Brown,south,Office Supplies,Binders,6.0,442.42,0.2,2123.62,2022-06-01,Houston,TX,39.0
+ORD-1813,Bob,Jones,South,Office Supplies,Phones,2.0,174.75,0.2,279.6,2022-04-22,Jacksonville,FL,59.0
+ORD-1814,David,Brown,South,Office Supplies,Chairs,2.0,,0.2,549.63,2022-07-12,Jacksonville,FL,42.0
+ORD-1815,Jane,Miller,South,Technology,Accessories,5.0,17.55,0.2,70.2,2020-05-02,Chicago,IL,34.0
+ORD-1816,Fiona,Jones,South,Office Supplies,Chairs,,346.57,0.2,1386.28,2023-12-07,New York,NY,61.0
+ORD-1817,Fiona,Williams,East,Furniture,Storage,7.0,161.47,0.3,791.2,2023-03-08,Austin,TX,29.0
+ORD-1818,John,Smith,Central,Furniture,Chairs,2.0,32.59,0.1,58.66,2023-06-06,New York,NY,33.0
+ORD-1819,Alice,Garcia,west ,Technology,Phones,7.0,306.86,0.3,1503.61,2023-07-21,Los Angeles,CA,54.0
+ORD-1820,Hannah,Miller,South,Technology,Accessories,5.0,124.2,0.3,434.7,2021-03-14,Austin,TX,33.0
+ORD-1821,George,Miller,West,Office Supplies,Storage,6.0,196.47,0.0,1178.82,2022-10-18,Phoenix,AZ,34.0
+ORD-1822,Chris,Davis,East,Technology,Accessories,8.0,44.89,0.3,251.38,2021-07-15,Houston,TX,48.0
+ORD-1823,David,Williams,South,Furniture,Binders,4.0,77.85,0.2,249.12,2020-04-27,Austin,TX,32.0
+ORD-1824,Bob,Williams,Central,Office Supplies,Chairs,7.0,152.5,0.2,854.0,2022-06-23,Austin,TX,30.0
+ORD-1825,Hannah,Johnson,West,Furniture,Accessories,6.0,49.43,0.0,296.58,2021-01-29,Los Angeles,CA,57.0
+ORD-1826,Jane,Miller,South,Office Supplies,Tables,2.0,455.86,0.0,911.72,2022-05-25,Chicago,IL,44.0
+ORD-1827,Fiona,Johnson,East,Technology,Chairs,8.0,7.99,0.0,63.92,2022-07-23,chicago,IL,38.0
+ORD-1828,David,Johnson,,Office Supplies,Binders,9.0,244.51,0.0,2200.59,2023-01-06,Phoenix,AZ,19.0
+ORD-1829,Chris,Garcia,west,Office Supplies,Accessories,5.0,66.01,0.0,330.05,2022-08-09,Chicago,IL,25.0
+ORD-1830,George,Johnson,,Furniture,Storage,4.0,157.3,0.3,440.44,2023-12-06,Jacksonville,FL,59.0
+ORD-1831,John,Jones,South,Furniture,Binders,6.0,463.4,,2780.4,2020-03-15,Dallas,TX,24.0
+ORD-1832,Chris,Brown,central,Office Supplies,Tables,8.0,85.04,0.3,476.22,2020-10-21,LOS ANGELES,CA,27.0
+ORD-1833,David,Smith,central,Technology,Accessories,3.0,483.09,0.1,1304.34,2020-01-21,Dallas,TX,21.0
+ORD-1834,Chris,Williams,Central ,Technology,Phones,1.0,106.87,0.0,106.87,2023-04-09,Dallas,TX,60.0
+ORD-1835,David,Jones,Central,Furniture,Chairs,4.0,372.08,,1488.32,2022-11-04,Los Angeles,CA,58.0
+ORD-1836,David,Smith,East,Technology,Electrnoics,,275.61,0.3,771.71,2023-05-19,Dallas,TX,53.0
+ORD-1837,Eva,Miller,Central,Furniture,Phones,,442.82,0.1,398.54,2021-07-13,DALLAS,TX,52.0
+ORD-1838,Bob,Miller,West,Technology,Accessories,9.0,279.23,0.3,,2023-01-14,Dallas,TX,60.0
+ORD-1839,Fiona,Miller,West,Office Supplies,Accessories,3.0,269.61,0.3,,2023-03-18,Phoenix,AZ,20.0
+ORD-1840,Eva,Jones,East,Furniture,Binders,5.0,101.75,0.0,508.75,2021-01-06,San Diego,CA,35.0
+ORD-1841,George,Jones,West,Furniture,Accessories,6.0,87.28,0.2,418.94,2022-03-28,Phoenix,AZ,63.0
+ORD-1842,Eva,Williams,West,Office Supplies,Storage,8.0,458.66,0.2,2935.42,2023-03-20,New York,XX,60.0
+ORD-1843,Alice,Brown,central,Furniture,Phones,6.0,,0.3,702.58,2023-03-10,Austin,TX,41.0
+ORD-1844,Alice,Davis,West,Furnture,Storage,3.0,189.18,0.0,567.54,2022-12-28,chicago,IL,49.0
+ORD-1845,Fiona,Johnson,East,Technology,Tables,6.0,381.11,0.1,2057.99,2023-07-07,Los Angeles,CA,51.0
+ORD-1846,Chris,Miller,Central,Furniture,Tables,1.0,172.72,0.2,138.18,2022-04-25,Jacksonville,FL,19.0
+ORD-1847,Bob,Garcia,SOUTH,Technology,Chairs,4.0,476.27,0.1,1714.57,2021-06-04,Dallas,TX,19.0
+ORD-1848,Fiona,Brown,Central,Furniture,Chairs,6.0,370.27,0.2,1777.3,2021-01-05,San Jose,CA,27.0
+ORD-1849,David,Garcia,East,Office Supplies,Tables,7.0,300.73,0.0,2105.11,2023-12-13,Los Angeles,CA,40.0
+ORD-1850,Jane,Williams,Central,Furniture,Accessories,3.0,441.04,,926.18,2020-04-10,Houston,XX,32.0
+ORD-1851,Bob,Williams,Central ,Office Supplies,Storage,9.0,,0.1,,2021-10-22,Los Angeles,CA,29.0
+ORD-1852,Bob,Williams,East,Technology,Tables,7.0,132.25,0.1,833.18,2022-08-25,Austin,TX,60.0
+ORD-1853,David,Smith,Central,Office Supplies,Chairs,1.0,235.19,0.3,164.63,2020-08-30,Jacksonville,FL,34.0
+ORD-1854,David,Garcia,East,Technology,Tables,2.0,117.35,0.1,211.23,2022-01-22,Los Angeles,CA,35.0
+ORD-1855,John,Brown,east,Furniture,Accessories,1.0,373.23,0.2,298.58,2021-05-26,Jacksonville,FL,31.0
+ORD-1856,Fiona,Davis,South,Technology,Tables,9.0,460.01,0.3,2898.06,2022-04-28,Los Angeles,CA,34.0
+ORD-1857,David,Brown,,Furniture,Storage,9.0,214.77,0.2,1546.34,2021-07-08,Phoenix,AZ,32.0
+ORD-1858,Alice,Jones,West,Furniture,Phones,7.0,174.36,0.2,976.42,2023-01-23,Phoenix,AZ,29.0
+ORD-1859,George,Jones,Central,Office Supplies,Accessories,3.0,480.97,0.0,1442.91,2020-08-13,San Diego,CA,33.0
+ORD-1860,Jane,Miller,Central,Office Supplies,Chairs,5.0,225.2,0.2,900.8,2020-08-01,New York,NY,49.0
+ORD-1861,Fiona,Davis,South,Office Supplies,Storage,4.0,247.08,0.0,988.32,2021-12-18,Los Angeles,CA,40.0
+ORD-1862,Hannah,Jones,South,Office Supplies,Tables,7.0,179.07,0.1,1128.14,2020-03-07,Dallas,TX,55.0
+ORD-1863,Alice,Williams,South,Technology,Tables,9.0,455.23,0.1,3687.36,2021-01-30,Los Angeles,CA,51.0
+ORD-1864,Chris,Brown,EAST,Technology,Phones,2.0,286.63,,,2021-09-03,Houston,TX,51.0
+ORD-1865,David,Garcia,South,Technology,Chairs,8.0,382.28,0.2,2446.59,2022-11-01,Jacksonville,FL,33.0
+ORD-1866,Hannah,Williams,South,Furniture,Chairs,9.0,406.84,0.3,2563.09,2023-06-14,Dallas,TX,51.0
+ORD-1867,David,Smith,Central,Technology,Binders,9.0,174.22,0.3,1097.59,2022-02-08,San Diego,CA,57.0
+ORD-1868,Bob,Jones,South,Technology,Chairs,7.0,219.68,0.0,1537.76,2023-11-23,Jacksonville,FL,24.0
+ORD-1869,Alice,Williams,East ,Technology,Phones,9.0,424.99,0.1,3442.42,2021-02-10,Phoenix,AZ,50.0
+ORD-1870,Bob,Williams,East,Office Supplies,Binders,9.0,184.81,0.1,1496.96,2022-07-13,San Jose,CA,21.0
+ORD-1871,John,Smith,,Technology,Binders,3.0,398.0,,835.8,2021-10-08,Dallas,TX,60.0
+ORD-1872,Bob,Johnson,South,Furniture,Electrnoics,4.0,,0.0,1883.16,2020-08-09,Phoenix,AZ,24.0
+ORD-1873,John,Brown,SOUTH,Office Supplies,Tables,2.0,313.49,0.3,438.89,2023-03-25,Houston,TX,35.0
+ORD-1874,John,Garcia,East,Furniture,Chairs,3.0,372.11,0.2,893.06,2021-10-15,dallas,TX,21.0
+ORD-1875,Hannah,Miller,south,Technology,Binders,5.0,403.52,0.2,1614.08,2021-03-03,Dallas,TX,28.0
+ORD-1876,David,Johnson,South,Office Supplies,Tables,5.0,423.29,0.0,2116.45,2023-03-27,Dallas,TX,60.0
+ORD-1877,Chris,Jones,South ,Furniture,Phones,6.0,200.55,0.0,1203.3,2022-09-03,New York,NY,37.0
+ORD-1878,Bob,Williams,West,Technology,Tables,7.0,30.38,0.2,170.13,2023-12-10,Dallas,TX,28.0
+ORD-1879,Alice,Davis,CENTRAL,Furniture,Accessories,7.0,203.93,0.1,1284.76,2022-10-02,new york,NY,32.0
+ORD-1880,John,Smith,West,Furniture,Electrnoics,1.0,338.51,0.0,338.51,2023-09-11,Phoenix,AZ,63.0
+ORD-1881,David,Smith,Central,Furniture,Tables,2.0,227.92,0.2,364.67,2021-01-05,San Diego,CA,34.0
+ORD-1882,Jane,Davis,East,Technology,Binders,9.0,375.74,0.2,2705.33,2023-09-29,New York,NY,51.0
+ORD-1883,Fiona,Brown,SOUTH,Technology,Binders,2.0,181.71,0.1,327.08,2023-07-09,New York,NY,65.0
+ORD-1884,Hannah,Johnson,Central,Furniture,Storage,6.0,319.2,0.1,1723.68,2023-07-30,dallas,TX,29.0
+ORD-1885,Chris,Miller,West,Office Supplies,Accessories,1.0,97.28,0.1,87.55,2022-04-29,San Diego,CA,59.0
+ORD-1886,Eva,Brown,South,Office Supplies,Phones,3.0,375.94,0.1,1015.04,2022-05-05,Dallas,TX,45.0
+ORD-1887,Hannah,Davis,East,Technology,Binders,2.0,275.12,0.3,385.17,2020-08-16,Phoenix,AZ,65.0
+ORD-1888,Jane,Williams,Central,Technology,Chairs,3.0,106.01,0.1,286.23,2020-10-06,Dallas,TX,52.0
+ORD-1889,Fiona,Davis,central,Technology,Accessories,5.0,149.5,0.3,,2023-08-06,Chicago,IL,25.0
+ORD-1890,Jane,Brown,Central,Technology,Phones,6.0,375.56,0.0,2253.36,2022-12-06,Austin,TX,44.0
+ORD-1891,Bob,Garcia,SOUTH,Furnture,Phones,9.0,243.89,,1756.01,2022-09-01,Phoenix,AZ,39.0
+ORD-1892,John,Smith,WEST,Office Supplies,Binders,4.0,111.94,0.3,313.43,2023-05-22,Los Angeles,CA,41.0
+ORD-1893,Chris,Smith,west,Technology,Phones,7.0,483.8,0.0,3386.6,2022-01-27,Jacksonville,FL,19.0
+ORD-1894,George,Jones,Central,Furniture,Binders,6.0,358.99,0.0,2153.94,2022-11-13,Jacksonville,FL,48.0
+ORD-1895,John,Jones,East,Furniture,Tables,2.0,478.78,0.3,670.29,2020-11-16,San Diego,CA,39.0
+ORD-1896,George,Davis,East,Office Supplies,Accessories,8.0,216.42,0.0,1731.36,2020-09-30,Chicago,IL,18.0
+ORD-1897,Fiona,Miller,West,Furniture,Storage,7.0,240.17,0.0,1681.19,2021-07-09,New York,NY,31.0
+ORD-1898,David,Williams,east,Office Supplies,Tables,7.0,449.49,0.3,2202.5,2022-04-23,Chicago,IL,42.0
+ORD-1899,Eva,Garcia,West,Office Supplies,Accessories,8.0,264.9,0.0,2119.2,2023-08-29,Austin,TX,53.0
+ORD-1900,Alice,Johnson,Central,Furniture,Binders,1.0,355.1,0.1,319.59,2023-10-18,Phoenix,AZ,53.0
+ORD-1901,John,Brown,West,Technology,Accessories,1.0,,0.1,,2021-10-29,San Diego,CA,58.0
+ORD-1902,Chris,Miller,West,Furniture,Electrnoics,8.0,226.13,0.2,1447.23,2022-09-26,Chicago,IL,20.0
+ORD-1903,Jane,Williams,Central,Furniture,Tables,4.0,66.11,0.0,264.44,2021-01-14,Houston,TX,22.0
+ORD-1904,Chris,Jones,East,Office Supplies,Chairs,5.0,106.96,0.2,427.84,2021-12-11,New York,NY,18.0
+ORD-1905,Fiona,Davis,West,Furniture,Chairs,8.0,5.47,0.1,39.38,2022-01-15,Chicago,IL,36.0
+ORD-1906,George,Brown,West,Furnture,Accessories,5.0,24.44,0.1,109.98,2021-11-05,SAN DIEGO,CA,50.0
+ORD-1907,Jane,Jones,Central ,Technology,Chairs,4.0,488.76,0.1,1759.54,2020-04-25,Houston,TX,59.0
+ORD-1908,Alice,Davis,East,Technology,Binders,6.0,124.97,0.0,749.82,2021-08-27,Los Angeles,CA,47.0
+ORD-1909,Alice,Brown,West,Technology,Phones,5.0,333.34,0.0,1666.7,2022-12-01,Phoenix,AZ,29.0
+ORD-1910,John,Johnson,Central,Furniture,Binders,7.0,420.35,0.1,2648.21,2021-01-13,Phoenix,AZ,27.0
+ORD-1911,Fiona,Williams,West,Office Supplies,Phones,7.0,277.58,0.2,1554.45,2023-05-14,Los Angeles,CA,51.0
+ORD-1912,David,Brown,South,Technology,Tables,4.0,80.81,0.2,258.59,2021-04-10,Dallas,TX,33.0
+ORD-1913,Fiona,Garcia,Central,Office Supplies,Storage,5.0,365.42,0.3,1278.97,2020-10-06,JACKSONVILLE,FL,57.0
+ORD-1914,George,Miller,East,Office Supplies,Phones,3.0,302.12,0.1,815.72,2021-09-09,Houston,TX,63.0
+ORD-1915,Chris,Smith,East,Technology,Chairs,4.0,366.97,0.2,1174.3,2020-04-27,New York,NY,46.0
+ORD-1916,Alice,Garcia,East,Technology,Binders,4.0,386.02,0.1,,2023-06-14,Chicago,IL,32.0
+ORD-1917,Chris,Garcia,East,Office Supplies,Tables,3.0,487.83,0.2,1170.79,2020-11-04,Austin,TX,65.0
+ORD-1918,Chris,Miller,West,Technology,Chairs,5.0,288.91,0.3,1011.18,2020-04-09,Jacksonville,FL,28.0
+ORD-1919,Chris,Smith,West,Office Supplies,Tables,5.0,174.11,0.3,609.38,2020-09-17,San Diego,CA,61.0
+ORD-1920,Alice,Garcia,EAST,Office Supplies,Electrnoics,7.0,325.99,0.1,,2022-09-19,Dallas,TX,51.0
+ORD-1921,Hannah,Brown,East,Technology,Binders,,38.88,0.2,124.42,2023-08-21,New York,NY,53.0
+ORD-1922,Bob,Brown,East,Furniture,Accessories,4.0,449.21,0.0,1796.84,2023-10-09,Austin,TX,47.0
+ORD-1923,George,Brown,West ,Technology,Binders,,64.09,0.3,403.77,2020-10-12,Austin,TX,
+ORD-1924,Hannah,Smith,East,Furniture,Storage,6.0,167.28,0.1,903.31,2020-11-23,New York,NY,
+ORD-1925,George,Garcia,East ,Office Supplies,Binders,4.0,,0.1,1471.64,2023-01-31,Dallas,TX,35.0
+ORD-1926,Jane,Davis,South,Office Supplies,Accessories,2.0,300.67,0.2,481.07,2020-03-03,San Diego,CA,36.0
+ORD-1927,Fiona,Smith,South,Furniture,Phones,6.0,199.85,0.1,1079.19,2021-11-17,Los Angeles,CA,56.0
+ORD-1928,Fiona,Brown,EAST,Office Supplies,Tables,2.0,239.35,0.3,335.09,2023-07-29,Jacksonville,FL,21.0
+ORD-1929,Eva,Miller,Central ,Furniture,Accessories,5.0,428.0,0.1,1926.0,2023-08-09,San Jose,CA,23.0
+ORD-1930,Fiona,Garcia,East,Furniture,Chairs,6.0,173.3,,,2022-01-07,San Jose,CA,50.0
+ORD-1931,Alice,Garcia,South,Office Supplies,Storage,4.0,435.48,0.0,1741.92,2022-10-27,Dallas,TX,49.0
+ORD-1932,David,Jones,Central,Furniture,Phones,3.0,48.63,0.0,145.89,2021-09-30,AUSTIN,TX,33.0
+ORD-1933,John,Jones,Central,Technology,Chairs,7.0,389.52,0.3,1908.65,2022-07-24,Chicago,IL,28.0
+ORD-1934,Eva,Johnson,East,Technology,Chairs,2.0,,0.2,679.26,2023-01-20,Los Angeles,CA,39.0
+ORD-1935,John,Davis,South,Office Supplies,Storage,6.0,95.0,0.0,570.0,2023-04-28,Los Angeles,CA,53.0
+ORD-1936,George,Davis,South,Furnture,Phones,4.0,218.02,0.2,697.66,2021-04-20,DALLAS,TX,40.0
+ORD-1937,John,Williams,Central,Furniture,Chairs,6.0,86.92,0.3,365.06,2020-02-22,SAN DIEGO,CA,43.0
+ORD-1938,John,Davis,East,Furniture,Chairs,4.0,354.77,0.0,1419.08,2022-01-23,Dallas,TX,48.0
+ORD-1939,Eva,Jones,West,Furniture,Phones,4.0,270.0,0.2,864.0,2021-04-30,Chicago,IL,46.0
+ORD-1940,Jane,Smith,West ,Furniture,Binders,4.0,319.49,0.0,1277.96,2023-10-19,Phoenix,AZ,22.0
+ORD-1941,Chris,Davis,south,Technology,Chairs,9.0,102.26,0.3,644.24,2023-02-09,san jose,CA,55.0
+ORD-1942,Fiona,Jones,west,Technology,Tables,7.0,109.81,0.3,538.07,2021-02-12,Dallas,TX,42.0
+ORD-1943,Fiona,Johnson,South,Office Supplies,Phones,3.0,25.54,0.0,76.62,2022-10-27,Los Angeles,CA,51.0
+ORD-1944,Alice,Garcia,South,Furniture,Chairs,3.0,164.42,0.2,394.61,2021-10-29,San Diego,CA,29.0
+ORD-1945,Eva,Davis,South,Furniture,Storage,6.0,282.07,,1523.18,2023-05-05,San Jose,CA,39.0
+ORD-1946,Alice,Johnson,west,Office Supplies,Accessories,6.0,429.68,0.1,2320.27,2022-04-14,Houston,TX,26.0
+ORD-1947,David,Garcia,South,Furniture,Tables,,,0.0,1340.52,2022-05-25,New York,NY,37.0
+ORD-1948,David,Miller,Central,Furniture,Accessories,9.0,220.52,0.2,1587.74,2021-01-01,Los Angeles,CA,46.0
+ORD-1949,Alice,Miller,EAST,Furniture,Accessories,4.0,,0.1,1716.44,2022-09-28,Houston,TX,61.0
+ORD-1950,Eva,Garcia,East,Furniture,Chairs,9.0,361.03,0.3,2274.49,2020-09-06,San Diego,CA,46.0
+ORD-1951,Alice,Davis,,Furniture,Tables,4.0,465.43,0.2,1489.38,2023-06-17,LOS ANGELES,XX,62.0
+ORD-1952,Fiona,Williams,EAST,Office Supplies,Tables,2.0,266.16,0.1,479.09,2021-01-14,Dallas,TX,44.0
+ORD-1953,Hannah,Jones,West,Furniture,Binders,2.0,133.16,0.2,213.06,2022-05-21,Los Angeles,CA,34.0
+ORD-1954,Bob,Smith,West,Office Supplies,Accessories,5.0,31.15,0.0,,2022-04-14,San Diego,CA,22.0
+ORD-1955,John,Smith,East,Furniture,Tables,4.0,364.41,0.2,1166.11,2022-02-13,Los Angeles,CA,62.0
+ORD-1956,Bob,Brown,West,Furnture,Binders,7.0,65.04,0.1,409.75,2022-07-07,Chicago,IL,30.0
+ORD-1957,Eva,Garcia,East,Technology,Phones,5.0,154.87,0.0,,2021-03-30,Austin,TX,59.0
+ORD-1958,Bob,Smith,East,Technology,Binders,6.0,268.57,0.2,1289.14,2020-12-31,Houston,TX,32.0
+ORD-1959,David,Davis,,Technology,Storage,4.0,284.39,0.3,796.29,2023-08-06,Phoenix,AZ,32.0
+ORD-1960,George,Williams,SOUTH,Office Supplies,Chairs,2.0,302.29,0.1,,2021-02-06,Austin,TX,35.0
+ORD-1961,John,Garcia,East,Office Supplies,Phones,9.0,,0.0,785.7,2020-02-27,San Diego,CA,19.0
+ORD-1962,Chris,Williams,,Furniture,Phones,7.0,192.97,,1080.63,2021-06-04,San Jose,CA,40.0
+ORD-1963,Eva,Davis,east,Technology,Storage,4.0,310.51,,869.43,2023-08-20,Chicago,IL,60.0
+ORD-1964,John,Smith,East,Office Supplies,Binders,3.0,485.06,0.1,1309.66,2023-02-12,Houston,TX,30.0
+ORD-1965,Bob,Smith,East,Furniture,Chairs,3.0,365.18,0.3,766.88,2020-07-28,SAN DIEGO,CA,60.0
+ORD-1966,David,Brown,West,Furniture,Binders,9.0,461.69,0.2,3324.17,2022-11-30,Houston,TX,21.0
+ORD-1967,Jane,Smith,South,Office Supplies,Tables,5.0,382.29,,1529.16,2022-03-26,Los Angeles,CA,64.0
+ORD-1968,Hannah,Garcia,,Technology,Binders,3.0,297.9,0.0,893.7,2020-06-21,Jacksonville,FL,42.0
+ORD-1969,Chris,Davis,East,Furniture,Phones,5.0,100.05,0.3,350.17,2020-08-21,Dallas,TX,28.0
+ORD-1970,Hannah,Miller,East,Technology,Chairs,2.0,335.01,0.0,670.02,2022-03-03,Austin,TX,65.0
+ORD-1971,John,Davis,West,Technology,Binders,4.0,313.57,0.1,1128.85,2022-03-03,LOS ANGELES,CA,59.0
+ORD-1972,David,Garcia,West,Technology,Chairs,2.0,303.22,0.0,606.44,2023-11-27,New York,NY,29.0
+ORD-1973,David,Garcia,West ,Furniture,Chairs,2.0,247.44,0.1,445.39,2022-11-28,San Jose,CA,30.0
+ORD-1974,Bob,Brown,South,Technology,Electrnoics,,266.69,0.2,1706.82,2020-04-28,New York,NY,26.0
+ORD-1975,Fiona,Brown,South,Furniture,Tables,1.0,170.55,0.2,136.44,2020-11-30,new york,NY,62.0
+ORD-1976,Bob,Smith,South,Technology,Phones,,262.06,0.3,1284.09,2023-09-21,Chicago,IL,55.0
+ORD-1977,Fiona,Johnson,East,Furniture,Storage,5.0,102.79,0.1,462.56,2023-01-02,Phoenix,AZ,23.0
+ORD-1978,Fiona,Davis,South,Technology,Chairs,8.0,403.56,0.2,2582.78,2023-04-29,Austin,TX,60.0
+ORD-1979,Chris,Davis,Central,Office Supplies,Storage,1.0,96.96,0.3,67.87,2020-11-19,Jacksonville,FL,60.0
+ORD-1980,Bob,Johnson,Central,Technology,Phones,7.0,47.06,0.3,230.59,2022-10-07,Los Angeles,XX,27.0
+ORD-1981,Jane,Brown,West,Technology,Chairs,5.0,220.94,0.0,1104.7,2023-03-16,New York,NY,40.0
+ORD-1982,Alice,Smith,South,Furniture,Chairs,4.0,330.86,0.3,926.41,2020-10-10,New York,NY,32.0
+ORD-1983,Alice,Johnson,Central,Furnture,Accessories,7.0,221.67,0.2,1241.35,2020-07-31,San Jose,CA,62.0
+ORD-1984,Bob,Smith,WEST,Technology,Storage,2.0,141.99,0.0,283.98,2022-07-17,Jacksonville,FL,40.0
+ORD-1985,Bob,Smith,South,Office Supplies,Binders,1.0,281.29,0.1,253.16,2022-01-21,Jacksonville,FL,
+ORD-1986,Hannah,Smith,East ,Office Supplies,Tables,1.0,176.77,0.1,159.09,2023-11-18,Jacksonville,FL,54.0
+ORD-1987,Chris,Jones,Central,Furniture,Binders,1.0,466.77,0.2,373.42,2020-12-04,Los Angeles,CA,51.0
+ORD-1988,Bob,Garcia,East,Office Supplies,Storage,5.0,461.71,0.2,1846.84,2022-11-11,Austin,TX,33.0
+ORD-1989,Hannah,Smith,South,Technology,Tables,7.0,253.67,0.0,1775.69,2020-04-14,Austin,TX,62.0
+ORD-1990,Fiona,Jones,central,Furniture,Binders,2.0,167.3,0.0,334.6,2023-12-26,Los Angeles,CA,58.0
+ORD-1991,David,Brown,South,Technology,Electrnoics,8.0,369.88,0.2,2367.23,2022-02-08,Chicago,IL,64.0
+ORD-1992,David,Johnson,East,Furniture,Tables,4.0,23.17,,74.14,2021-12-16,Los Angeles,CA,49.0
+ORD-1993,Fiona,Garcia,,Furniture,Chairs,3.0,240.01,0.1,648.03,2022-02-01,Dallas,TX,55.0
+ORD-1994,Eva,Miller,East,Furniture,Binders,8.0,,0.1,1234.66,2023-05-29,San Diego,CA,57.0
+ORD-1995,Hannah,Johnson,South,Furniture,Tables,2.0,,0.1,829.21,2021-01-13,Dallas,TX,63.0
+ORD-1996,Hannah,Garcia,South,Office Supplies,Electrnoics,3.0,10.94,,26.26,2023-05-30,Chicago,IL,22.0
+ORD-1997,Fiona,Miller,east,Technology,Tables,3.0,278.64,0.3,585.14,2023-07-05,Chicago,IL,34.0
+ORD-1998,Jane,Johnson,Central,Technology,Tables,1.0,371.63,0.2,297.3,2021-12-13,LOS ANGELES,CA,39.0
+ORD-1999,George,Garcia,East,Technology,Accessories,6.0,245.08,0.2,1176.38,2023-10-22,Los Angeles,CA,56.0
+ORD-1118,Eva,Davis,west ,Furniture,Storage,3.0,437.07,0.3,917.85,2023-05-29,Phoenix,AZ,58.0
+ORD-1978,Fiona,Davis,South,Technology,Chairs,8.0,403.56,0.2,2582.78,2023-04-29,San Jose,CA,65.0
+ORD-1025,John,Davis,West,Office Supplies,Phones,8.0,133.0,0.0,1064.0,2023-12-09,Dallas,TX,35.0
+ORD-1220,John,Jones,Central,Technology,Phones,7.0,454.47,0.1,2863.16,2023-10-27,Austin,TX,45.0
+ORD-1314,David,Jones,west,Office Supplies,Accessories,3.0,29.1,0.1,78.57,2021-12-08,Phoenix,AZ,30.0
+ORD-1381,Fiona,Smith,Central,Furniture,Tables,7.0,433.88,0.2,2429.73,2021-12-16,jacksonville,FL,59.0
+ORD-1489,Jane,Brown,West,Technology,Tables,4.0,440.48,0.0,1761.92,2022-10-19,Houston,TX,18.0
+ORD-1598,John,Williams,West,Technology,Storage,1.0,440.24,0.3,308.17,2021-06-22,Austin,TX,36.0
+ORD-1832,Chris,Brown,central,Office Supplies,Tables,8.0,85.04,0.3,476.22,2020-10-21,Jacksonville,FL,51.0
+ORD-1564,Eva,Miller,west,Office Supplies,Accessories,6.0,332.85,0.3,1397.97,2022-11-06,PHOENIX,AZ,21.0
+ORD-1762,Hannah,Davis,Central,Office Supplies,Chairs,7.0,48.29,0.1,304.23,2023-08-31,new york,NY,60.0
+ORD-1760,Jane,Johnson,Central,Furniture,Accessories,6.0,82.11,0.0,492.66,2022-02-05,Phoenix,AZ,20.0
+ORD-1607,Fiona,Smith,West,Furniture,Storage,3.0,138.93,0.2,333.43,2020-12-06,Phoenix,AZ,58.0
+ORD-1869,Alice,Williams,East ,Technology,Phones,9.0,424.99,0.1,3442.42,2021-02-10,Phoenix,AZ,27.0
+ORD-1131,Eva,Johnson,Central,Furnture,Electrnoics,3.0,58.48,0.2,140.35,2022-04-21,Los Angeles,CA,45.0
+ORD-1819,Alice,Garcia,west ,Technology,Phones,7.0,306.86,0.3,1503.61,2023-07-21,Dallas,TX,51.0
+ORD-1920,Alice,Garcia,EAST,Office Supplies,Electrnoics,7.0,325.99,0.1,,2022-09-19,Phoenix,AZ,56.0
+ORD-1682,Eva,Brown,West,Furniture,Chairs,4.0,433.69,0.3,1214.33,2021-06-11,Los Angeles,CA,64.0
+ORD-1177,Jane,Jones,East,Technology,Phones,3.0,192.03,0.2,460.87,2023-07-18,Jacksonville,FL,36.0
+ORD-1454,Fiona,Miller,South,Office Supplies,Storage,2.0,456.96,0.3,639.74,2021-10-19,San Jose,CA,59.0
